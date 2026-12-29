@@ -1,193 +1,33 @@
-<!DOCTYPE html>
-<html>
+<!doctype html>
+<html lang="zh-CN">
 <head>
-    <!-- so meta -->
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="HandheldFriendly" content="True">
-    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
-    <meta name="description" content="Coding Interview University I originally created this as a short to-do list of study topics for becoming a software engineer, but it grew to the large list you see today. After going through this stud">
-<meta property="og:type" content="article">
-<meta property="og:title" content="Google Interview University 一套完整的学习手册帮助自己准备 Google 的面试">
-<meta property="og:url" content="https://ccro.cc/2018/09/30/Google%20Interview%20University%20%E4%B8%80%E5%A5%97%E5%AE%8C%E6%95%B4%E7%9A%84%E5%AD%A6%E4%B9%A0%E6%89%8B%E5%86%8C%E5%B8%AE%E5%8A%A9%E8%87%AA%E5%B7%B1%E5%87%86%E5%A4%87%20Google%20%E7%9A%84%E9%9D%A2%E8%AF%95/index.html">
-<meta property="og:site_name" content="CCRO&#39;s BLOG">
-<meta property="og:description" content="Coding Interview University I originally created this as a short to-do list of study topics for becoming a software engineer, but it grew to the large list you see today. After going through this stud">
-<meta property="og:locale">
-<meta property="og:image" content="https://d3j2pkmjtin6ou.cloudfront.net/coding-at-the-whiteboard-silicon-valley.png">
-<meta property="og:image" content="https://d3j2pkmjtin6ou.cloudfront.net/art_board_sm_2.jpg">
-<meta property="article:published_time" content="2018-09-29T18:09:00.000Z">
-<meta property="article:modified_time" content="2020-04-28T04:49:56.000Z">
-<meta property="article:author" content="ccro">
-<meta name="twitter:card" content="summary">
-<meta name="twitter:image" content="https://d3j2pkmjtin6ou.cloudfront.net/coding-at-the-whiteboard-silicon-valley.png">
-    
-    
-        
-          
-              <link rel="shortcut icon" href="/images/favicon.ico">
-          
-        
-        
-          
-            <link rel="icon" type="image/png" href="/images/favicon-192x192.png" sizes="192x192">
-          
-        
-        
-          
-            <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
-          
-        
-    
-    <!-- title -->
-    <title>Google Interview University 一套完整的学习手册帮助自己准备 Google 的面试</title>
-    <!-- styles -->
-    
-<link rel="stylesheet" href="/lib/font-awesome/css/font-awesome.min.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 
-    
-<link rel="stylesheet" href="/lib/meslo-LG/styles.css">
+<title>Google Interview University 一套完整的学习手册帮助自己准备 Google 的面试 · CCRO&#39;s BLOG</title>
+<link rel="canonical" href="https://ccro.cc/2018/09/30/Google%20Interview%20University%20%E4%B8%80%E5%A5%97%E5%AE%8C%E6%95%B4%E7%9A%84%E5%AD%A6%E4%B9%A0%E6%89%8B%E5%86%8C%E5%B8%AE%E5%8A%A9%E8%87%AA%E5%B7%B1%E5%87%86%E5%A4%87%20Google%20%E7%9A%84%E9%9D%A2%E8%AF%95/index.html">
+<link rel="icon" href="/images/favicon.ico">
+<link rel="alternate" type="application/atom+xml" href="/atom.xml">
 
-    
-<link rel="stylesheet" href="/lib/justified-gallery/justifiedGallery.min.css">
-
-    
-<link rel="stylesheet" href="/css/style.css">
-
-    <!-- rss -->
-    
-    
-    <!-- jquery -->
-    
-<script src="/lib/jquery/jquery.min.js"></script>
-
-<meta name="generator" content="Hexo 5.4.0"></head>
-
+<link rel="stylesheet" href="/css/main.css">
+<meta name="generator" content="Hexo 8.1.2"></head>
 <body>
-    <div class="banner">
-<div id="blogtitel" class="blogtitel">CCRO&#39;s BLOG</div>
-<ul id="wrapper" class="wrapper">
-  <div class="sun">
-    <div class="star"></div>
-  </div>
-  <div class="mercury">
-    <div class="planet">
-      <div class="shadow"></div>
-    </div>
-  </div>
-  <div class="venus">
-    <div class="planet">
-      <div class="shadow"></div>
-    </div>
-  </div>
-  <div class="earth">
-    <div class="planet"><div class="shadow"></div></div>
-  </div>
-  <div class="mars">
-    <div class="planet"><div class="shadow"></div></div>
-  </div>
-  <div class="jupiter">
-    <div class="planet"><div class="shadow"></div></div>
-  </div>
-</ul>
-</div>
+<header><a class="brand" href="/">CCRO&#39;s BLOG</a>
+<nav><a href="/archives/">归档</a><a target="_blank" rel="noopener" href="https://github.com/ccrocc">GitHub</a><a href="/atom.xml">RSS</a></nav></header>
 
-    <div class="background">
-      
-        <div id="header-post">
-  <a id="menu-icon" href="#"><i class="fa fa-bars fa-lg"></i></a>
-  <a id="menu-icon-tablet" href="#"><i class="fa fa-bars fa-lg"></i></a>
-  <a id="top-icon-tablet" href="#" onclick="$('html, body').animate({ scrollTop: 0 }, 'fast');" style="display:none;"><i class="fa fa-chevron-up fa-lg"></i></a>
-  <span id="menu">
-    <span id="nav">
-      <ul>
-         
-          <li><a href="/">Home</a></li>
-         
-          <li><a href="/archives/">Writing</a></li>
-         
-          <li><a target="_blank" rel="noopener" href="http://github.com/ccrocc">Projects</a></li>
-        
-      </ul>
-    </span>
-    <br/>
-    <span id="actions">
-      <ul>
-        
-        <li><a class="icon" href="/2019/10/19/CYMATICS-Science-Vs-Music-Nigel-Stanford/"><i class="fa fa-chevron-left" aria-hidden="true" onmouseover='$("#i-prev").toggle();' onmouseout='$("#i-prev").toggle();'></i></a></li>
-        
-        
-        <li><a class="icon" href="/2018/09/08/%E5%8F%94%E6%9C%AC%E5%8D%8E%E3%80%8A%E4%BA%BA%E7%94%9F%E7%9A%84%E6%99%BA%E6%85%A7%E3%80%8B/"><i class="fa fa-chevron-right" aria-hidden="true" onmouseover='$("#i-next").toggle();' onmouseout='$("#i-next").toggle();'></i></a></li>
-        
-        <li><a class="icon" href="#" onclick="$('html, body').animate({ scrollTop: 0 }, 'fast');"><i class="fa fa-chevron-up" aria-hidden="true" onmouseover='$("#i-top").toggle();' onmouseout='$("#i-top").toggle();'></i></a></li>
-        <li><a class="icon" href="#"><i class="fa fa-share-alt" aria-hidden="true" onmouseover='$("#i-share").toggle();' onmouseout='$("#i-share").toggle();' onclick='$("#share").toggle();return false;'></i></a></li>
-      </ul>
-      <span id="i-prev" class="info" style="display:none;">Previous post</span>
-      <span id="i-next" class="info" style="display:none;">Next post</span>
-      <span id="i-top" class="info" style="display:none;">Back to top</span>
-      <span id="i-share" class="info" style="display:none;">Share post</span>
-    </span>
-    <br/>
-    <div id="share" style="display: none">
-      <ul>
-  <li><a class="icon" target="_blank" rel="noopener" href="http://www.facebook.com/sharer.php?u=https://ccro.cc/2018/09/30/Google%20Interview%20University%20%E4%B8%80%E5%A5%97%E5%AE%8C%E6%95%B4%E7%9A%84%E5%AD%A6%E4%B9%A0%E6%89%8B%E5%86%8C%E5%B8%AE%E5%8A%A9%E8%87%AA%E5%B7%B1%E5%87%86%E5%A4%87%20Google%20%E7%9A%84%E9%9D%A2%E8%AF%95/"><i class="fa fa-facebook " aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="https://twitter.com/share?url=https://ccro.cc/2018/09/30/Google%20Interview%20University%20%E4%B8%80%E5%A5%97%E5%AE%8C%E6%95%B4%E7%9A%84%E5%AD%A6%E4%B9%A0%E6%89%8B%E5%86%8C%E5%B8%AE%E5%8A%A9%E8%87%AA%E5%B7%B1%E5%87%86%E5%A4%87%20Google%20%E7%9A%84%E9%9D%A2%E8%AF%95/&text=Google Interview University 一套完整的学习手册帮助自己准备 Google 的面试"><i class="fa fa-twitter " aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="http://www.linkedin.com/shareArticle?url=https://ccro.cc/2018/09/30/Google%20Interview%20University%20%E4%B8%80%E5%A5%97%E5%AE%8C%E6%95%B4%E7%9A%84%E5%AD%A6%E4%B9%A0%E6%89%8B%E5%86%8C%E5%B8%AE%E5%8A%A9%E8%87%AA%E5%B7%B1%E5%87%86%E5%A4%87%20Google%20%E7%9A%84%E9%9D%A2%E8%AF%95/&title=Google Interview University 一套完整的学习手册帮助自己准备 Google 的面试"><i class="fa fa-linkedin " aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="https://pinterest.com/pin/create/bookmarklet/?url=https://ccro.cc/2018/09/30/Google%20Interview%20University%20%E4%B8%80%E5%A5%97%E5%AE%8C%E6%95%B4%E7%9A%84%E5%AD%A6%E4%B9%A0%E6%89%8B%E5%86%8C%E5%B8%AE%E5%8A%A9%E8%87%AA%E5%B7%B1%E5%87%86%E5%A4%87%20Google%20%E7%9A%84%E9%9D%A2%E8%AF%95/&is_video=false&description=Google Interview University 一套完整的学习手册帮助自己准备 Google 的面试"><i class="fa fa-pinterest " aria-hidden="true"></i></a></li>
-  <li><a class="icon" href="mailto:?subject=Google Interview University 一套完整的学习手册帮助自己准备 Google 的面试&body=Check out this article: https://ccro.cc/2018/09/30/Google%20Interview%20University%20%E4%B8%80%E5%A5%97%E5%AE%8C%E6%95%B4%E7%9A%84%E5%AD%A6%E4%B9%A0%E6%89%8B%E5%86%8C%E5%B8%AE%E5%8A%A9%E8%87%AA%E5%B7%B1%E5%87%86%E5%A4%87%20Google%20%E7%9A%84%E9%9D%A2%E8%AF%95/"><i class="fa fa-envelope " aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="https://getpocket.com/save?url=https://ccro.cc/2018/09/30/Google%20Interview%20University%20%E4%B8%80%E5%A5%97%E5%AE%8C%E6%95%B4%E7%9A%84%E5%AD%A6%E4%B9%A0%E6%89%8B%E5%86%8C%E5%B8%AE%E5%8A%A9%E8%87%AA%E5%B7%B1%E5%87%86%E5%A4%87%20Google%20%E7%9A%84%E9%9D%A2%E8%AF%95/&title=Google Interview University 一套完整的学习手册帮助自己准备 Google 的面试"><i class="fa fa-get-pocket " aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="http://reddit.com/submit?url=https://ccro.cc/2018/09/30/Google%20Interview%20University%20%E4%B8%80%E5%A5%97%E5%AE%8C%E6%95%B4%E7%9A%84%E5%AD%A6%E4%B9%A0%E6%89%8B%E5%86%8C%E5%B8%AE%E5%8A%A9%E8%87%AA%E5%B7%B1%E5%87%86%E5%A4%87%20Google%20%E7%9A%84%E9%9D%A2%E8%AF%95/&title=Google Interview University 一套完整的学习手册帮助自己准备 Google 的面试"><i class="fa fa-reddit " aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="http://www.stumbleupon.com/submit?url=https://ccro.cc/2018/09/30/Google%20Interview%20University%20%E4%B8%80%E5%A5%97%E5%AE%8C%E6%95%B4%E7%9A%84%E5%AD%A6%E4%B9%A0%E6%89%8B%E5%86%8C%E5%B8%AE%E5%8A%A9%E8%87%AA%E5%B7%B1%E5%87%86%E5%A4%87%20Google%20%E7%9A%84%E9%9D%A2%E8%AF%95/&title=Google Interview University 一套完整的学习手册帮助自己准备 Google 的面试"><i class="fa fa-stumbleupon " aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="http://digg.com/submit?url=https://ccro.cc/2018/09/30/Google%20Interview%20University%20%E4%B8%80%E5%A5%97%E5%AE%8C%E6%95%B4%E7%9A%84%E5%AD%A6%E4%B9%A0%E6%89%8B%E5%86%8C%E5%B8%AE%E5%8A%A9%E8%87%AA%E5%B7%B1%E5%87%86%E5%A4%87%20Google%20%E7%9A%84%E9%9D%A2%E8%AF%95/&title=Google Interview University 一套完整的学习手册帮助自己准备 Google 的面试"><i class="fa fa-digg " aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="http://www.tumblr.com/share/link?url=https://ccro.cc/2018/09/30/Google%20Interview%20University%20%E4%B8%80%E5%A5%97%E5%AE%8C%E6%95%B4%E7%9A%84%E5%AD%A6%E4%B9%A0%E6%89%8B%E5%86%8C%E5%B8%AE%E5%8A%A9%E8%87%AA%E5%B7%B1%E5%87%86%E5%A4%87%20Google%20%E7%9A%84%E9%9D%A2%E8%AF%95/&name=Google Interview University 一套完整的学习手册帮助自己准备 Google 的面试&description="><i class="fa fa-tumblr " aria-hidden="true"></i></a></li>
-</ul>
-
-    </div>
-    <div id="toc">
-      <ol class="toc"><li class="toc-item toc-level-1"><a class="toc-link" href="#Coding-Interview-University"><span class="toc-number">1.</span> <span class="toc-text">Coding Interview University</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#What-is-it"><span class="toc-number">1.1.</span> <span class="toc-text">What is it?</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Table-of-Contents"><span class="toc-number">1.2.</span> <span class="toc-text">Table of Contents</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Why-use-it"><span class="toc-number">1.3.</span> <span class="toc-text">Why use it?</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#How-to-use-it"><span class="toc-number">1.4.</span> <span class="toc-text">How to use it</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Don%E2%80%99t-feel-you-aren%E2%80%99t-smart-enough"><span class="toc-number">1.5.</span> <span class="toc-text">Don’t feel you aren’t smart enough</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#About-Video-Resources"><span class="toc-number">1.6.</span> <span class="toc-text">About Video Resources</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Interview-Process-amp-General-Interview-Prep"><span class="toc-number">1.7.</span> <span class="toc-text">Interview Process &amp; General Interview Prep</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Pick-One-Language-for-the-Interview"><span class="toc-number">1.8.</span> <span class="toc-text">Pick One Language for the Interview</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Book-List"><span class="toc-number">1.9.</span> <span class="toc-text">Book List</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#Interview-Prep"><span class="toc-number">1.9.1.</span> <span class="toc-text">Interview Prep</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Computer-Architecture"><span class="toc-number">1.9.2.</span> <span class="toc-text">Computer Architecture</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Language-Specific"><span class="toc-number">1.9.3.</span> <span class="toc-text">Language Specific</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#C"><span class="toc-number">1.9.4.</span> <span class="toc-text">C++</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Java"><span class="toc-number">1.9.5.</span> <span class="toc-text">Java</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Python"><span class="toc-number">1.9.6.</span> <span class="toc-text">Python</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Before-you-Get-Started"><span class="toc-number">1.10.</span> <span class="toc-text">Before you Get Started</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#1-You-Won%E2%80%99t-Remember-it-All"><span class="toc-number">1.10.1.</span> <span class="toc-text">1. You Won’t Remember it All</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#2-Use-Flashcards"><span class="toc-number">1.10.2.</span> <span class="toc-text">2. Use Flashcards</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#3-Review-review-review"><span class="toc-number">1.10.3.</span> <span class="toc-text">3. Review, review, review</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#4-Focus"><span class="toc-number">1.10.4.</span> <span class="toc-text">4. Focus</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#What-you-won%E2%80%99t-see-covered"><span class="toc-number">1.11.</span> <span class="toc-text">What you won’t see covered</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#The-Daily-Plan"><span class="toc-number">1.12.</span> <span class="toc-text">The Daily Plan</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Prerequisite-Knowledge"><span class="toc-number">1.13.</span> <span class="toc-text">Prerequisite Knowledge</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Algorithmic-complexity-Big-O-Asymptotic-analysis"><span class="toc-number">1.14.</span> <span class="toc-text">Algorithmic complexity &#x2F; Big-O &#x2F; Asymptotic analysis</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Data-Structures"><span class="toc-number">1.15.</span> <span class="toc-text">Data Structures</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#Arrays"><span class="toc-number">1.15.1.</span> <span class="toc-text">Arrays</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Linked-Lists"><span class="toc-number">1.15.2.</span> <span class="toc-text">Linked Lists</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Stack"><span class="toc-number">1.15.3.</span> <span class="toc-text">Stack</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Queue"><span class="toc-number">1.15.4.</span> <span class="toc-text">Queue</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Hash-table"><span class="toc-number">1.15.5.</span> <span class="toc-text">Hash table</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#More-Knowledge"><span class="toc-number">1.16.</span> <span class="toc-text">More Knowledge</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#Binary-search"><span class="toc-number">1.16.1.</span> <span class="toc-text">Binary search</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Bitwise-operations"><span class="toc-number">1.16.2.</span> <span class="toc-text">Bitwise operations</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Trees"><span class="toc-number">1.17.</span> <span class="toc-text">Trees</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#Trees-Notes-amp-Background"><span class="toc-number">1.17.1.</span> <span class="toc-text">Trees - Notes &amp; Background</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Binary-search-trees-BSTs"><span class="toc-number">1.17.2.</span> <span class="toc-text">Binary search trees: BSTs</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Heap-Priority-Queue-Binary-Heap"><span class="toc-number">1.17.3.</span> <span class="toc-text">Heap &#x2F; Priority Queue &#x2F; Binary Heap</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Sorting"><span class="toc-number">1.18.</span> <span class="toc-text">Sorting</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Graphs"><span class="toc-number">1.19.</span> <span class="toc-text">Graphs</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Even-More-Knowledge"><span class="toc-number">1.20.</span> <span class="toc-text">Even More Knowledge</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#Recursion"><span class="toc-number">1.20.1.</span> <span class="toc-text">Recursion</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Dynamic-Programming"><span class="toc-number">1.20.2.</span> <span class="toc-text">Dynamic Programming</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Object-Oriented-Programming"><span class="toc-number">1.20.3.</span> <span class="toc-text">Object-Oriented Programming</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Design-patterns"><span class="toc-number">1.20.4.</span> <span class="toc-text">Design patterns</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Combinatorics-n-choose-k-amp-Probability"><span class="toc-number">1.20.5.</span> <span class="toc-text">Combinatorics (n choose k) &amp; Probability</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#NP-NP-Complete-and-Approximation-Algorithms"><span class="toc-number">1.20.6.</span> <span class="toc-text">NP, NP-Complete and Approximation Algorithms</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Caches"><span class="toc-number">1.20.7.</span> <span class="toc-text">Caches</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Processes-and-Threads"><span class="toc-number">1.20.8.</span> <span class="toc-text">Processes and Threads</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Testing"><span class="toc-number">1.20.9.</span> <span class="toc-text">Testing</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Scheduling"><span class="toc-number">1.20.10.</span> <span class="toc-text">Scheduling</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#String-searching-amp-manipulations"><span class="toc-number">1.20.11.</span> <span class="toc-text">String searching &amp; manipulations</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Tries"><span class="toc-number">1.20.12.</span> <span class="toc-text">Tries</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Floating-Point-Numbers"><span class="toc-number">1.20.13.</span> <span class="toc-text">Floating Point Numbers</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Unicode"><span class="toc-number">1.20.14.</span> <span class="toc-text">Unicode</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Endianness"><span class="toc-number">1.20.15.</span> <span class="toc-text">Endianness</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Networking"><span class="toc-number">1.20.16.</span> <span class="toc-text">Networking</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#System-Design-Scalability-Data-Handling"><span class="toc-number">1.21.</span> <span class="toc-text">System Design, Scalability, Data Handling</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Final-Review"><span class="toc-number">1.22.</span> <span class="toc-text">Final Review</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Coding-Question-Practice"><span class="toc-number">1.23.</span> <span class="toc-text">Coding Question Practice</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Coding-exercises-challenges"><span class="toc-number">1.24.</span> <span class="toc-text">Coding exercises&#x2F;challenges</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Once-you%E2%80%99re-closer-to-the-interview"><span class="toc-number">1.25.</span> <span class="toc-text">Once you’re closer to the interview</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Your-Resume"><span class="toc-number">1.26.</span> <span class="toc-text">Your Resume</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Be-thinking-of-for-when-the-interview-comes"><span class="toc-number">1.27.</span> <span class="toc-text">Be thinking of for when the interview comes</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Have-questions-for-the-interviewer"><span class="toc-number">1.28.</span> <span class="toc-text">Have questions for the interviewer</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Once-You%E2%80%99ve-Got-The-Job"><span class="toc-number">1.29.</span> <span class="toc-text">Once You’ve Got The Job</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Additional-Books"><span class="toc-number">1.30.</span> <span class="toc-text">Additional Books</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Additional-Learning"><span class="toc-number">1.31.</span> <span class="toc-text">Additional Learning</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#Compilers"><span class="toc-number">1.31.1.</span> <span class="toc-text">Compilers</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Emacs-and-vi-m"><span class="toc-number">1.31.2.</span> <span class="toc-text">Emacs and vi(m)</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Unix-command-line-tools"><span class="toc-number">1.31.3.</span> <span class="toc-text">Unix command line tools</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Information-theory-videos"><span class="toc-number">1.31.4.</span> <span class="toc-text">Information theory (videos)</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Parity-amp-Hamming-Code-videos"><span class="toc-number">1.31.5.</span> <span class="toc-text">Parity &amp; Hamming Code (videos)</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Entropy"><span class="toc-number">1.31.6.</span> <span class="toc-text">Entropy</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Cryptography"><span class="toc-number">1.31.7.</span> <span class="toc-text">Cryptography</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Compression"><span class="toc-number">1.31.8.</span> <span class="toc-text">Compression</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Computer-Security"><span class="toc-number">1.31.9.</span> <span class="toc-text">Computer Security</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Garbage-collection"><span class="toc-number">1.31.10.</span> <span class="toc-text">Garbage collection</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Parallel-Programming"><span class="toc-number">1.31.11.</span> <span class="toc-text">Parallel Programming</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Messaging-Serialization-and-Queueing-Systems"><span class="toc-number">1.31.12.</span> <span class="toc-text">Messaging, Serialization, and Queueing Systems</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#A"><span class="toc-number">1.31.13.</span> <span class="toc-text">A*</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Fast-Fourier-Transform"><span class="toc-number">1.31.14.</span> <span class="toc-text">Fast Fourier Transform</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Bloom-Filter"><span class="toc-number">1.31.15.</span> <span class="toc-text">Bloom Filter</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#HyperLogLog"><span class="toc-number">1.31.16.</span> <span class="toc-text">HyperLogLog</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Locality-Sensitive-Hashing"><span class="toc-number">1.31.17.</span> <span class="toc-text">Locality-Sensitive Hashing</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#van-Emde-Boas-Trees"><span class="toc-number">1.31.18.</span> <span class="toc-text">van Emde Boas Trees</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Augmented-Data-Structures"><span class="toc-number">1.31.19.</span> <span class="toc-text">Augmented Data Structures</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Balanced-search-trees"><span class="toc-number">1.31.20.</span> <span class="toc-text">Balanced search trees</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#k-D-Trees"><span class="toc-number">1.31.21.</span> <span class="toc-text">k-D Trees</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Skip-lists"><span class="toc-number">1.31.22.</span> <span class="toc-text">Skip lists</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Network-Flows"><span class="toc-number">1.31.23.</span> <span class="toc-text">Network Flows</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Disjoint-Sets-amp-Union-Find"><span class="toc-number">1.31.24.</span> <span class="toc-text">Disjoint Sets &amp; Union Find</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Math-for-Fast-Processing"><span class="toc-number">1.31.25.</span> <span class="toc-text">Math for Fast Processing</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Treap"><span class="toc-number">1.31.26.</span> <span class="toc-text">Treap</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Linear-Programming-videos"><span class="toc-number">1.31.27.</span> <span class="toc-text">Linear Programming (videos)</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Geometry-Convex-hull-videos"><span class="toc-number">1.31.28.</span> <span class="toc-text">Geometry, Convex hull (videos)</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Discrete-math"><span class="toc-number">1.31.29.</span> <span class="toc-text">Discrete math</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Machine-Learning"><span class="toc-number">1.31.30.</span> <span class="toc-text">Machine Learning</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Additional-Detail-on-Some-Subjects"><span class="toc-number">1.32.</span> <span class="toc-text">Additional Detail on Some Subjects</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Video-Series"><span class="toc-number">1.33.</span> <span class="toc-text">Video Series</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Computer-Science-Courses"><span class="toc-number">1.34.</span> <span class="toc-text">Computer Science Courses</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Papers"><span class="toc-number">1.35.</span> <span class="toc-text">Papers</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#LICENSE"><span class="toc-number">1.36.</span> <span class="toc-text">LICENSE</span></a></li></ol></li></ol>
-    </div>
-  </span>
-</div>
-
-      
-      <div class="content index width mx-auto px2 my4">
-          
-          <article class="post" itemscope itemtype="http://schema.org/BlogPosting">
-  <header>
-    
-    <h1 class="posttitle" itemprop="name headline">
-        Google Interview University 一套完整的学习手册帮助自己准备 Google 的面试
-    </h1>
-
-
-
-    <div class="meta">
-      <span class="author" itemprop="author" itemscope itemtype="http://schema.org/Person">
-        <span itemprop="name">CCRO's BLOG</span>
-      </span>
-      
-    <div class="postdate">
-        <time datetime="2018-09-29T18:09:00.000Z" itemprop="datePublished">2018-09-30</time>
-    </div>
-
-
-      
-
-    </div>
-  </header>
-  
-
-  <div class="content" itemprop="articleBody">
-    <h1 id="Coding-Interview-University"><a href="#Coding-Interview-University" class="headerlink" title="Coding Interview University"></a>Coding Interview University</h1><blockquote>
-<p>I originally created this as a short to-do list of study topics for becoming a software engineer, but it grew to the large list you see today.</p>
-<p>After going through this study plan, <a target="_blank" rel="noopener" href="https://startupnextdoor.com/ive-been-acquired-by-amazon/?src=ciu">I got hired as a Software Development Engineer at Amazon</a>!<br>You probably won’t have to study as much as I did. Anyway, everything you need is here.</p>
+<main><article>
+<time>2018-09-30</time>
+<h1>Google Interview University 一套完整的学习手册帮助自己准备 Google 的面试</h1>
+<div class="prose" itemprop="articleBody"><h1 id="Coding-Interview-University"><a href="#Coding-Interview-University" class="headerlink" title="Coding Interview University"></a>Coding Interview University</h1><blockquote>
+<p>I originally created this as a short to-do list of study topics for becoming a software engineer,<br>but it grew to the large list you see today. After going through this study plan, <a target="_blank" rel="noopener" href="https://startupnextdoor.com/ive-been-acquired-by-amazon/?src=ciu">I got hired<br>as a Software Development Engineer at Amazon</a>!<br>You probably won’t have to study as much as I did. Anyway, everything you need is here.</p>
 <p>I studied about 8-12 hours a day, for several months. This is my story: <a target="_blank" rel="noopener" href="https://medium.freecodecamp.org/why-i-studied-full-time-for-8-months-for-a-google-interview-cc662ce9bb13">Why I studied full-time for 8 months for a Google interview</a></p>
-<p>The items listed here will prepare you well for an interview at just about any software company, including the giants: Amazon, Facebook, Google or Microsoft.</p>
+<p>The items listed here will prepare you well for an interview at just about any software company,<br>including the giants: Amazon, Facebook, Google or Microsoft.</p>
 <p><em>Best of luck to you!</em></p>
 </blockquote>
 <h2 id="What-is-it"><a href="#What-is-it" class="headerlink" title="What is it?"></a>What is it?</h2><p>This is my multi-month study plan for going from web developer (self-taught, no CS degree) to software engineer for a large company.</p>
 <p><img src="https://d3j2pkmjtin6ou.cloudfront.net/coding-at-the-whiteboard-silicon-valley.png" alt="Coding at the whiteboard - from HBO&#39;s Silicon Valley"></p>
-<p>This is meant for <strong>new software engineers</strong> or those switching from<br>software/web development to software engineering (where computer science knowledge is required). If you have<br>many years of experience and are claiming many years of software engineering experience, expect a harder interview.</p>
-<p>If you have many years of software/web development experience, note that large software companies like Google, Amazon,<br>Facebook and Microsoft view software engineering as different from software/web development, and they require computer science knowledge.</p>
+<p>This is meant for <strong>new software engineers</strong> or those switching from<br>software&#x2F;web development to software engineering (where computer science knowledge is required). If you have<br>many years of experience and are claiming many years of software engineering experience, expect a harder interview.</p>
+<p>If you have many years of software&#x2F;web development experience, note that large software companies like Google, Amazon,<br>Facebook and Microsoft view software engineering as different from software&#x2F;web development, and they require computer science knowledge.</p>
 <p>If you want to be a reliability engineer or operations engineer, study more from the optional list (networking, security).</p>
 <hr>
 <h2 id="Table-of-Contents"><a href="#Table-of-Contents" class="headerlink" title="Table of Contents"></a>Table of Contents</h2><ul>
@@ -219,7 +59,7 @@
 <li><a href="#what-you-wont-see-covered">What you won’t see covered</a></li>
 <li><a href="#the-daily-plan">The Daily Plan</a></li>
 <li><a href="#prerequisite-knowledge">Prerequisite Knowledge</a></li>
-<li><a href="#algorithmic-complexity--big-o--asymptotic-analysis">Algorithmic complexity / Big-O / Asymptotic analysis</a></li>
+<li><a href="#algorithmic-complexity--big-o--asymptotic-analysis">Algorithmic complexity &#x2F; Big-O &#x2F; Asymptotic analysis</a></li>
 <li><a href="#data-structures">Data Structures</a></li>
 <li><a href="#more-knowledge">More Knowledge</a></li>
 <li><a href="#trees">Trees</a></li>
@@ -229,7 +69,7 @@
 <li><a href="#system-design-scalability-data-handling">System Design, Scalability, Data Handling</a></li>
 <li><a href="#final-review">Final Review</a></li>
 <li><a href="#coding-question-practice">Coding Question Practice</a></li>
-<li><a href="#coding-exerciseschallenges">Coding exercises/challenges</a></li>
+<li><a href="#coding-exerciseschallenges">Coding exercises&#x2F;challenges</a></li>
 <li><a href="#once-youre-closer-to-the-interview">Once you’re closer to the interview</a></li>
 <li><a href="#your-resume">Your Resume</a></li>
 <li><a href="#be-thinking-of-for-when-the-interview-comes">Be thinking of for when the interview comes</a></li>
@@ -278,7 +118,7 @@
 <li><a href="#what-you-wont-see-covered">What you won’t see covered</a></li>
 <li><a href="#the-daily-plan">The Daily Plan</a></li>
 <li><a href="#prerequisite-knowledge">Prerequisite Knowledge</a></li>
-<li><a href="#algorithmic-complexity--big-o--asymptotic-analysis">Algorithmic complexity / Big-O / Asymptotic analysis</a></li>
+<li><a href="#algorithmic-complexity--big-o--asymptotic-analysis">Algorithmic complexity &#x2F; Big-O &#x2F; Asymptotic analysis</a></li>
 <li><a href="#data-structures">Data Structures</a></li>
 <li><a href="#more-knowledge">More Knowledge</a></li>
 <li><a href="#trees">Trees</a></li>
@@ -288,7 +128,7 @@
 <li><a href="#system-design-scalability-data-handling">System Design, Scalability, Data Handling</a></li>
 <li><a href="#final-review">Final Review</a></li>
 <li><a href="#coding-question-practice">Coding Question Practice</a></li>
-<li><a href="#coding-exerciseschallenges">Coding exercises/challenges</a></li>
+<li><a href="#coding-exerciseschallenges">Coding exercises&#x2F;challenges</a></li>
 <li><a href="#once-youre-closer-to-the-interview">Once you’re closer to the interview</a></li>
 <li><a href="#your-resume">Your Resume</a></li>
 <li><a href="#be-thinking-of-for-when-the-interview-comes">Be thinking of for when the interview comes</a></li>
@@ -340,30 +180,37 @@
 <pre><code>I&#39;d appreciate your help to add free and always-available public sources, such as YouTube videos to accompany the online course videos.
 I like using university lectures.
 </code></pre>
-<h2 id="Interview-Process-amp-General-Interview-Prep"><a href="#Interview-Process-amp-General-Interview-Prep" class="headerlink" title="Interview Process &amp; General Interview Prep"></a>Interview Process &amp; General Interview Prep</h2><details>
+<h2 id="Interview-Process-General-Interview-Prep"><a href="#Interview-Process-General-Interview-Prep" class="headerlink" title="Interview Process &amp; General Interview Prep"></a>Interview Process &amp; General Interview Prep</h2><details>
 <summary>Interview Process & General Interview Prep</summary>
 
 <ul>
-<li><p><a target="_blank" rel="noopener" href="https://medium.com/always-be-coding/abc-always-be-coding-d5f8051afce2#.4heg8zvm4">ABC: Always Be Coding</a></p>
+<li><p><input disabled="" type="checkbox"> 
+<a target="_blank" rel="noopener" href="https://medium.com/always-be-coding/abc-always-be-coding-d5f8051afce2#.4heg8zvm4">ABC: Always Be Coding</a></p>
 </li>
-<li><p><a target="_blank" rel="noopener" href="https://medium.com/@dpup/whiteboarding-4df873dbba2e#.hf6jn45g1">Whiteboarding</a></p>
+<li><p><input disabled="" type="checkbox"> 
+<a target="_blank" rel="noopener" href="https://medium.com/@dpup/whiteboarding-4df873dbba2e#.hf6jn45g1">Whiteboarding</a></p>
 </li>
-<li><p><a target="_blank" rel="noopener" href="http://www.coderust.com/blog/2014/04/10/effective-whiteboarding-during-programming-interviews/">Effective Whiteboarding during Programming Interviews</a></p>
+<li><p><input disabled="" type="checkbox"> 
+<a target="_blank" rel="noopener" href="http://www.coderust.com/blog/2014/04/10/effective-whiteboarding-during-programming-interviews/">Effective Whiteboarding during Programming Interviews</a></p>
 </li>
-<li><p><a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=N233T0epWTs">Demystifying Tech Recruiting</a></p>
+<li><p><input disabled="" type="checkbox"> 
+<a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=N233T0epWTs">Demystifying Tech Recruiting</a></p>
 </li>
-<li><p><input disabled="" type="checkbox">  Cracking The Coding Interview Set 1:</p>
+<li><p><input disabled="" type="checkbox"> 
+Cracking The Coding Interview Set 1:</p>
 <ul>
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=rEJzOhC5ZtQ">Gayle L McDowell - Cracking The Coding Interview (video)</a></li>
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=aClxtDcdpsQ">Cracking the Coding Interview with Author Gayle Laakmann McDowell (video)</a></li>
 </ul>
 </li>
-<li><p><input disabled="" type="checkbox">  How to Get a Job at the Big 4:</p>
+<li><p><input disabled="" type="checkbox"> 
+How to Get a Job at the Big 4:</p>
 <ul>
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=YJZCUhxNCv8">How to Get a Job at the Big 4 - Amazon, Facebook, Google &amp; Microsoft (video)</a></li>
 </ul>
 </li>
-<li><p><input disabled="" type="checkbox">  Prep Course:</p>
+<li><p><input disabled="" type="checkbox"> 
+Prep Course:</p>
 <ul>
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.udemy.com/software-engineer-interview-unleashed">Software Engineer Interview Unleashed (paid course)</a>:<ul>
 <li>Learn how to make yourself ready for software engineer interviews from a former Google interviewer.</li>
@@ -404,7 +251,7 @@ I like using university lectures.
 <li><a target="_blank" rel="noopener" href="http://www.byte-by-byte.com/choose-the-right-language-for-your-coding-interview/">http://www.byte-by-byte.com/choose-the-right-language-for-your-coding-interview/</a></li>
 <li><a target="_blank" rel="noopener" href="http://blog.codingforinterviews.com/best-programming-language-jobs/">http://blog.codingforinterviews.com/best-programming-language-jobs/</a></li>
 </ul>
-<p><a href="programming-language-resources.md">See language resources here</a></p>
+<p><a target="_blank" rel="noopener" href="https://github.com/jwasham/coding-interview-university/blob/main/programming-language-resources.md">See language resources here</a></p>
 <p>You’ll see some C, C++, and Python learning included below, because I’m learning. There are a few books involved, see the bottom.</p>
 <h2 id="Book-List"><a href="#Book-List" class="headerlink" title="Book List"></a>Book List</h2><p>This is a shorter list than what I used. This is abbreviated to save you time.</p>
 <h3 id="Interview-Prep"><a href="#Interview-Prep" class="headerlink" title="Interview Prep"></a>Interview Prep</h3><ul>
@@ -434,8 +281,7 @@ I like using university lectures.
 </details>
 
 <h3 id="Computer-Architecture"><a href="#Computer-Architecture" class="headerlink" title="Computer Architecture"></a>Computer Architecture</h3><ul>
-<li><p><a target="_blank" rel="noopener" href="https://www.amazon.com/Write-Great-Code-Understanding-Machine/dp/1593270038">Write Great Code: Volume 1: Understanding the Machine</a></p>
-<ul>
+<li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.amazon.com/Write-Great-Code-Understanding-Machine/dp/1593270038">Write Great Code: Volume 1: Understanding the Machine</a><ul>
 <li><p>The book was published in 2004, and is somewhat outdated, but it’s a terrific resource for understanding a computer in brief.</p>
 </li>
 <li><p>The author invented <a target="_blank" rel="noopener" href="https://en.wikipedia.org/wiki/High_Level_Assembly">HLA</a>, so take mentions and examples in HLA with a grain of salt. Not widely used, but decent examples of what assembly looks like.</p>
@@ -462,7 +308,7 @@ I like using university lectures.
 <h3 id="Language-Specific"><a href="#Language-Specific" class="headerlink" title="Language Specific"></a>Language Specific</h3><p><strong>You need to choose a language for the interview (see above).</strong></p>
 <p>Here are my recommendations by language. I don’t have resources for all languages. I welcome additions.</p>
 <p>If you read through one of these, you should have all the data structures and algorithms knowledge you’ll need to start doing coding problems.<br><strong>You can skip all the video lectures in this project</strong>, unless you’d like a review.</p>
-<p><a href="programming-language-resources.md">Additional language-specific resources here.</a></p>
+<p><a target="_blank" rel="noopener" href="https://github.com/jwasham/coding-interview-university/blob/main/programming-language-resources.md">Additional language-specific resources here.</a></p>
 <h3 id="C"><a href="#C" class="headerlink" title="C++"></a>C++</h3><details>
 <summary>C++</summary>
 
@@ -553,7 +399,7 @@ I like using university lectures.
 <p>Why code in all of these?</p>
 <ul>
 <li>Practice, practice, practice, until I’m sick of it, and can do it with no problem (some have many edge cases and bookkeeping details to remember)</li>
-<li>Work within the raw constraints (allocating/freeing memory without help of garbage collection (except Python or Java))</li>
+<li>Work within the raw constraints (allocating&#x2F;freeing memory without help of garbage collection (except Python or Java))</li>
 <li>Make use of built-in types so I have experience using the built-in tools for real-world use (not going to write my own linked list implementation in production)</li>
 </ul>
 <p>I may not have time to do all of these for every subject, but I’ll try.</p>
@@ -569,7 +415,8 @@ I like using university lectures.
 <summary>Prerequisite Knowledge</summary>
 
 <ul>
-<li><p><strong>Learn C</strong></p>
+<li><p><input disabled="" type="checkbox"> 
+<strong>Learn C</strong></p>
 <ul>
 <li>C is everywhere. You’ll see examples in books, lectures, videos, <em>everywhere</em> while you’re studying.</li>
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.amazon.com/Programming-Language-Brian-W-Kernighan/dp/0131103628">C Programming Language, Vol 2</a><ul>
@@ -579,7 +426,8 @@ I like using university lectures.
 </li>
 </ul>
 </li>
-<li><p><strong>How computers process a program:</strong></p>
+<li><p><input disabled="" type="checkbox"> 
+<strong>How computers process a program:</strong></p>
 <ul>
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=XM4lGflQFvA">How CPU executes a program (video)</a></li>
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://youtu.be/1I5ZMmrOfnA">How computers calculate - ALU (video)</a></li>
@@ -591,7 +439,7 @@ I like using university lectures.
 </ul>
 </details>
 
-<h2 id="Algorithmic-complexity-Big-O-Asymptotic-analysis"><a href="#Algorithmic-complexity-Big-O-Asymptotic-analysis" class="headerlink" title="Algorithmic complexity / Big-O / Asymptotic analysis"></a>Algorithmic complexity / Big-O / Asymptotic analysis</h2><details>
+<h2 id="Algorithmic-complexity-Big-O-Asymptotic-analysis"><a href="#Algorithmic-complexity-Big-O-Asymptotic-analysis" class="headerlink" title="Algorithmic complexity &#x2F; Big-O &#x2F; Asymptotic analysis"></a>Algorithmic complexity &#x2F; Big-O &#x2F; Asymptotic analysis</h2><details>
 <summary>Algorithmic complexity / Big-O / Asymptotic analysis</summary>
 
 <ul>
@@ -657,21 +505,21 @@ I like using university lectures.
 <li><input disabled="" type="checkbox"> delete(index) - delete item at index, shifting all trailing elements left</li>
 <li><input disabled="" type="checkbox"> remove(item) - looks for value and removes index holding it (even if in multiple places)</li>
 <li><input disabled="" type="checkbox"> find(item) - looks for value and returns first index with that value, -1 if not found</li>
-<li><input disabled="" type="checkbox"> resize(new_capacity) // private function<ul>
+<li><input disabled="" type="checkbox"> resize(new_capacity) &#x2F;&#x2F; private function<ul>
 <li>when you reach capacity, resize to double the size</li>
-<li>when popping an item, if size is 1/4 of capacity, resize to half</li>
+<li>when popping an item, if size is 1&#x2F;4 of capacity, resize to half</li>
 </ul>
 </li>
 </ul>
 </li>
 <li><input disabled="" type="checkbox"> Time<ul>
-<li>O(1) to add/remove at end (amortized for allocations for more space), index, or update</li>
-<li>O(n) to insert/remove elsewhere</li>
+<li>O(1) to add&#x2F;remove at end (amortized for allocations for more space), index, or update</li>
+<li>O(n) to insert&#x2F;remove elsewhere</li>
 </ul>
 </li>
 <li><input disabled="" type="checkbox"> Space<ul>
 <li>contiguous in memory, so proximity helps performance</li>
-<li>space needed = (array capacity, which is &gt;= n) * size of item, but even if 2n, still O(n)</li>
+<li>space needed &#x3D; (array capacity, which is &gt;&#x3D; n) * size of item, but even if 2n, still O(n)</li>
 </ul>
 </li>
 </ul>
@@ -683,9 +531,7 @@ I like using university lectures.
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://archive.org/details/ucberkeley_webcast_-c4I3gFYe3w">CS 61B - Linked Lists 2 (video)</a></li>
 </ul>
 </li>
-<li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=QN6FPiD0Gzo">C Code (video)</a><pre><code>  - not the whole video, just portions about Node struct and memory allocation.
-</code></pre>
-</li>
+<li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=QN6FPiD0Gzo">C Code (video)</a><br>  - not the whole video, just portions about Node struct and memory allocation.</li>
 <li><input disabled="" type="checkbox"> Linked List vs Arrays:<ul>
 <li><a target="_blank" rel="noopener" href="https://www.coursera.org/learn/data-structures-optimizing-performance/lecture/rjBs9/core-linked-lists-vs-arrays">Core Linked Lists Vs Arrays (video)</a></li>
 <li><a target="_blank" rel="noopener" href="https://www.coursera.org/learn/data-structures-optimizing-performance/lecture/QUaUd/in-the-real-world-lists-vs-arrays">In The Real World Linked Lists Vs Arrays (video)</a></li>
@@ -729,7 +575,7 @@ I like using university lectures.
 <li><h3 id="Queue"><a href="#Queue" class="headerlink" title="Queue"></a>Queue</h3><ul>
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://archive.org/details/0102WhatYouShouldKnow/05_03-usingQueuesForFirst-inFirst-out.mp4">Using Queues First-In First-Out(video)</a></li>
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.coursera.org/lecture/data-structures/queues-EShpq">Queue (video)</a></li>
-<li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://en.wikipedia.org/wiki/Circular_buffer">Circular buffer/FIFO</a></li>
+<li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://en.wikipedia.org/wiki/Circular_buffer">Circular buffer&#x2F;FIFO</a></li>
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://archive.org/details/0102WhatYouShouldKnow/05_04-priorityQueuesAndDeques.mp4">Priority Queues (video)</a></li>
 <li><input disabled="" type="checkbox"> Implement using linked-list, with tail pointer:<ul>
 <li>enqueue(value) - adds value at position at tail</li>
@@ -754,7 +600,8 @@ I like using university lectures.
 </ul>
 </li>
 <li><h3 id="Hash-table"><a href="#Hash-table" class="headerlink" title="Hash table"></a>Hash table</h3><ul>
-<li><p><input disabled="" type="checkbox">  Videos:</p>
+<li><p><input disabled="" type="checkbox"> 
+Videos:</p>
 <ul>
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=0M_kIqhwbFo&list=PLUl4u3cNGP61Oq3tWYp6V_F-5jb5L2iHb&index=8">Hashing with Chaining (video)</a></li>
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=BRO7mVIFt08&index=9&list=PLUl4u3cNGP61Oq3tWYp6V_F-5jb5L2iHb">Table Doubling, Karp-Rabin (video)</a></li>
@@ -764,7 +611,8 @@ I like using university lectures.
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=N0COwN14gt0&list=PL2B4EEwhKD-NbwZ4ezj7gyc_3yNrojKM9&index=4">(Advanced) Perfect hashing (video)</a></li>
 </ul>
 </li>
-<li><p><input disabled="" type="checkbox">  Online Courses:</p>
+<li><p><input disabled="" type="checkbox"> 
+Online Courses:</p>
 <ul>
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://archive.org/details/0102WhatYouShouldKnow/06_02-understandingHashFunctions.mp4">Understanding Hash Functions (video)</a></li>
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://archive.org/details/0102WhatYouShouldKnow/06_03-usingHashTables.mp4">Using Hash Tables (video)</a></li>
@@ -780,7 +628,8 @@ I like using university lectures.
 </li>
 </ul>
 </li>
-<li><p><input disabled="" type="checkbox">  implement with array using linear probing</p>
+<li><p><input disabled="" type="checkbox"> 
+implement with array using linear probing</p>
 <ul>
 <li>hash(k, m) - m is size of hash table</li>
 <li>add(key, value) - if key already exists, update value</li>
@@ -855,7 +704,7 @@ I like using university lectures.
 <summary>Trees</summary>
 
 <ul>
-<li><h3 id="Trees-Notes-amp-Background"><a href="#Trees-Notes-amp-Background" class="headerlink" title="Trees - Notes &amp; Background"></a>Trees - Notes &amp; Background</h3><ul>
+<li><h3 id="Trees-Notes-Background"><a href="#Trees-Notes-Background" class="headerlink" title="Trees - Notes &amp; Background"></a>Trees - Notes &amp; Background</h3><ul>
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.coursera.org/learn/data-structures-optimizing-performance/lecture/ovovP/core-trees">Series: Core Trees (video)</a></li>
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.coursera.org/learn/data-structures/lecture/95qda/trees">Series: Trees (video)</a></li>
 <li>basic tree construction</li>
@@ -865,7 +714,7 @@ I like using university lectures.
 <li>BFS notes:<ul>
 <li>level order (BFS, using queue)</li>
 <li>time complexity: O(n)</li>
-<li>space complexity: best: O(1), worst: O(n/2)=O(n)</li>
+<li>space complexity: best: O(1), worst: O(n&#x2F;2)&#x3D;O(n)</li>
 </ul>
 </li>
 <li>DFS notes:<ul>
@@ -888,8 +737,8 @@ I like using university lectures.
 </li>
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.coursera.org/learn/data-structures/lecture/E7cXP/introduction">Introduction (video)</a></li>
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=9Jry5-82I68">MIT (video)</a></li>
-<li>C/C++:<ul>
-<li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=COZK7NATh4k&list=PL2_aWCzGMAwI3W_JlcBbtYTwiQSsOTa6P&index=28">Binary search tree - Implementation in C/C++ (video)</a></li>
+<li>C&#x2F;C++:<ul>
+<li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=COZK7NATh4k&list=PL2_aWCzGMAwI3W_JlcBbtYTwiQSsOTa6P&index=28">Binary search tree - Implementation in C&#x2F;C++ (video)</a></li>
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=hWokyBoo0aI&list=PL2_aWCzGMAwI3W_JlcBbtYTwiQSsOTa6P&index=29">BST implementation - memory allocation in stack and heap (video)</a></li>
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=Ut90klNN264&index=30&list=PL2_aWCzGMAwI3W_JlcBbtYTwiQSsOTa6P">Find min and max element in a binary search tree (video)</a></li>
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=_pnqMz5nrRs&list=PL2_aWCzGMAwI3W_JlcBbtYTwiQSsOTa6P&index=31">Find height of a binary tree (video)</a></li>
@@ -902,22 +751,22 @@ I like using university lectures.
 </ul>
 </li>
 <li><input disabled="" type="checkbox"> Implement:<ul>
-<li><input disabled="" type="checkbox"> insert    // insert value into tree</li>
-<li><input disabled="" type="checkbox"> get_node_count // get count of values stored</li>
-<li><input disabled="" type="checkbox"> print_values // prints the values in the tree, from min to max</li>
+<li><input disabled="" type="checkbox"> insert    &#x2F;&#x2F; insert value into tree</li>
+<li><input disabled="" type="checkbox"> get_node_count &#x2F;&#x2F; get count of values stored</li>
+<li><input disabled="" type="checkbox"> print_values &#x2F;&#x2F; prints the values in the tree, from min to max</li>
 <li><input disabled="" type="checkbox"> delete_tree</li>
-<li><input disabled="" type="checkbox"> is_in_tree // returns true if given value exists in the tree</li>
-<li><input disabled="" type="checkbox"> get_height // returns the height in nodes (single node’s height is 1)</li>
-<li><input disabled="" type="checkbox"> get_min   // returns the minimum value stored in the tree</li>
-<li><input disabled="" type="checkbox"> get_max   // returns the maximum value stored in the tree</li>
+<li><input disabled="" type="checkbox"> is_in_tree &#x2F;&#x2F; returns true if given value exists in the tree</li>
+<li><input disabled="" type="checkbox"> get_height &#x2F;&#x2F; returns the height in nodes (single node’s height is 1)</li>
+<li><input disabled="" type="checkbox"> get_min   &#x2F;&#x2F; returns the minimum value stored in the tree</li>
+<li><input disabled="" type="checkbox"> get_max   &#x2F;&#x2F; returns the maximum value stored in the tree</li>
 <li><input disabled="" type="checkbox"> is_binary_search_tree</li>
 <li><input disabled="" type="checkbox"> delete_value</li>
-<li><input disabled="" type="checkbox"> get_successor // returns next-highest value in tree after given value, -1 if none</li>
+<li><input disabled="" type="checkbox"> get_successor &#x2F;&#x2F; returns next-highest value in tree after given value, -1 if none</li>
 </ul>
 </li>
 </ul>
 </li>
-<li><h3 id="Heap-Priority-Queue-Binary-Heap"><a href="#Heap-Priority-Queue-Binary-Heap" class="headerlink" title="Heap / Priority Queue / Binary Heap"></a>Heap / Priority Queue / Binary Heap</h3><ul>
+<li><h3 id="Heap-Priority-Queue-Binary-Heap"><a href="#Heap-Priority-Queue-Binary-Heap" class="headerlink" title="Heap &#x2F; Priority Queue &#x2F; Binary Heap"></a>Heap &#x2F; Priority Queue &#x2F; Binary Heap</h3><ul>
 <li>visualized as a tree, but is usually linear in storage (array, linked list)</li>
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://en.wikipedia.org/wiki/Heap_(data_structure)">Heap</a></li>
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.coursera.org/learn/data-structures/lecture/2OpTs/introduction">Introduction (video)</a></li>
@@ -971,7 +820,8 @@ I like using university lectures.
 <ul>
 <li><p>For heapsort, see Heap data structure above. Heap sort is great, but not stable.</p>
 </li>
-<li><p><a target="_blank" rel="noopener" href="https://www.coursera.org/learn/algorithms-part1/home/week/3">Sedgewick - Mergesort (5 videos)</a></p>
+<li><p><input disabled="" type="checkbox"> 
+<a target="_blank" rel="noopener" href="https://www.coursera.org/learn/algorithms-part1/home/week/3">Sedgewick - Mergesort (5 videos)</a></p>
 <ul>
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.coursera.org/learn/algorithms-part1/lecture/ARWDq/mergesort">1. Mergesort</a></li>
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.coursera.org/learn/algorithms-part1/lecture/PWNEl/bottom-up-mergesort">2. Bottom up Mergesort</a></li>
@@ -980,7 +830,8 @@ I like using university lectures.
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.coursera.org/learn/algorithms-part1/lecture/pvvLZ/stability">5. Stability</a></li>
 </ul>
 </li>
-<li><p><a target="_blank" rel="noopener" href="https://www.coursera.org/learn/algorithms-part1/home/week/3">Sedgewick - Quicksort (4 videos)</a></p>
+<li><p><input disabled="" type="checkbox"> 
+<a target="_blank" rel="noopener" href="https://www.coursera.org/learn/algorithms-part1/home/week/3">Sedgewick - Quicksort (4 videos)</a></p>
 <ul>
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.coursera.org/learn/algorithms-part1/lecture/vjvnC/quicksort">1. Quicksort</a></li>
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.coursera.org/learn/algorithms-part1/lecture/UQxFT/selection">2. Selection</a></li>
@@ -988,7 +839,8 @@ I like using university lectures.
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.coursera.org/learn/algorithms-part1/lecture/QBNZ7/system-sorts">4. System Sorts</a></li>
 </ul>
 </li>
-<li><p><input disabled="" type="checkbox">  UC Berkeley:</p>
+<li><p><input disabled="" type="checkbox"> 
+UC Berkeley:</p>
 <ul>
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://archive.org/details/ucberkeley_webcast_EiUvYS2DT6I">CS 61B Lecture 29: Sorting I (video)</a></li>
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://archive.org/details/ucberkeley_webcast_2hTY3t80Qsk">CS 61B Lecture 30: Sorting II (video)</a></li>
@@ -996,35 +848,45 @@ I like using university lectures.
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://archive.org/details/ucberkeley_webcast_qNMQ4ly43p4">CS 61B Lecture 33: Sorting V (video)</a></li>
 </ul>
 </li>
-<li><p><a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=P00xJgWzz2c&index=1&list=PL89B61F78B552C1AB">Bubble Sort (video)</a></p>
+<li><p><input disabled="" type="checkbox"> 
+<a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=P00xJgWzz2c&index=1&list=PL89B61F78B552C1AB">Bubble Sort (video)</a></p>
 </li>
-<li><p><a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=ni_zk257Nqo&index=7&list=PL89B61F78B552C1AB">Analyzing Bubble Sort (video)</a></p>
+<li><p><input disabled="" type="checkbox"> 
+<a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=ni_zk257Nqo&index=7&list=PL89B61F78B552C1AB">Analyzing Bubble Sort (video)</a></p>
 </li>
-<li><p><a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=Kg4bqzAqRBM&index=3&list=PLUl4u3cNGP61Oq3tWYp6V_F-5jb5L2iHb">Insertion Sort, Merge Sort (video)</a></p>
+<li><p><input disabled="" type="checkbox"> 
+<a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=Kg4bqzAqRBM&index=3&list=PLUl4u3cNGP61Oq3tWYp6V_F-5jb5L2iHb">Insertion Sort, Merge Sort (video)</a></p>
 </li>
-<li><p><a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=c4BRHC7kTaQ&index=2&list=PL89B61F78B552C1AB">Insertion Sort (video)</a></p>
+<li><p><input disabled="" type="checkbox"> 
+<a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=c4BRHC7kTaQ&index=2&list=PL89B61F78B552C1AB">Insertion Sort (video)</a></p>
 </li>
-<li><p><a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=GCae1WNvnZM&index=3&list=PL89B61F78B552C1AB">Merge Sort (video)</a></p>
+<li><p><input disabled="" type="checkbox"> 
+<a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=GCae1WNvnZM&index=3&list=PL89B61F78B552C1AB">Merge Sort (video)</a></p>
 </li>
-<li><p><a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=y_G9BkAm6B8&index=4&list=PL89B61F78B552C1AB">Quicksort (video)</a></p>
+<li><p><input disabled="" type="checkbox"> 
+<a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=y_G9BkAm6B8&index=4&list=PL89B61F78B552C1AB">Quicksort (video)</a></p>
 </li>
-<li><p><a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=6nDMgr0-Yyo&index=8&list=PL89B61F78B552C1AB">Selection Sort (video)</a></p>
+<li><p><input disabled="" type="checkbox"> 
+<a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=6nDMgr0-Yyo&index=8&list=PL89B61F78B552C1AB">Selection Sort (video)</a></p>
 </li>
-<li><p><input disabled="" type="checkbox">  Merge sort code:</p>
+<li><p><input disabled="" type="checkbox"> 
+Merge sort code:</p>
 <ul>
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="http://www.cs.yale.edu/homes/aspnes/classes/223/examples/sorting/mergesort.c">Using output array (C)</a></li>
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://github.com/jwasham/practice-python/blob/master/merge_sort/merge_sort.py">Using output array (Python)</a></li>
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://github.com/jwasham/practice-cpp/blob/master/merge_sort/merge_sort.cc">In-place (C++)</a></li>
 </ul>
 </li>
-<li><p><input disabled="" type="checkbox">  Quick sort code:</p>
+<li><p><input disabled="" type="checkbox"> 
+Quick sort code:</p>
 <ul>
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="http://www.cs.yale.edu/homes/aspnes/classes/223/examples/randomization/quick.c">Implementation (C)</a></li>
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://github.com/jwasham/practice-c/blob/master/quick_sort/quick_sort.c">Implementation (C)</a></li>
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://github.com/jwasham/practice-python/blob/master/quick_sort/quick_sort.py">Implementation (Python)</a></li>
 </ul>
 </li>
-<li><p><input disabled="" type="checkbox">  Implement:</p>
+<li><p><input disabled="" type="checkbox"> 
+Implement:</p>
 <ul>
 <li><input disabled="" type="checkbox"> Mergesort: O(n log n) average and worst case</li>
 <li><input disabled="" type="checkbox"> Quicksort O(n log n) average case</li>
@@ -1032,7 +894,8 @@ I like using university lectures.
 <li>For heapsort, see Heap data structure above.</li>
 </ul>
 </li>
-<li><p><input disabled="" type="checkbox">  Not required, but I recommended them:</p>
+<li><p><input disabled="" type="checkbox"> 
+Not required, but I recommended them:</p>
 <ul>
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.coursera.org/learn/algorithms-part2/home/week/3">Sedgewick - Radix Sorts (6 videos)</a><ul>
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.coursera.org/learn/algorithms-part2/lecture/vGHvb/strings-in-java">1. Strings in Java</a></li>
@@ -1073,13 +936,15 @@ I like using university lectures.
 <li>When asked a question, look for a graph-based solution first, then move on if none.</li>
 </ul>
 </li>
-<li><p><input disabled="" type="checkbox">  MIT(videos):</p>
+<li><p><input disabled="" type="checkbox"> 
+MIT(videos):</p>
 <ul>
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=s-CYnVz-uh4&list=PLUl4u3cNGP61Oq3tWYp6V_F-5jb5L2iHb&index=13">Breadth-First Search</a></li>
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=AfSk24UTFS8&list=PLUl4u3cNGP61Oq3tWYp6V_F-5jb5L2iHb&index=14">Depth-First Search</a></li>
 </ul>
 </li>
-<li><p><input disabled="" type="checkbox">  Skiena Lectures - great intro:</p>
+<li><p><input disabled="" type="checkbox"> 
+Skiena Lectures - great intro:</p>
 <ul>
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=OiXxhDrFruw&list=PLOtl7M3yp-DV69F32zdK7YJcNXpTunF2b&index=11">CSE373 2012 - Lecture 11 - Graph Data Structures (video)</a></li>
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=g5vF8jscteo&list=PLOtl7M3yp-DV69F32zdK7YJcNXpTunF2b&index=12">CSE373 2012 - Lecture 12 - Breadth-First Search (video)</a></li>
@@ -1089,7 +954,8 @@ I like using university lectures.
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=jgDOQq6iWy8&index=16&list=PLOtl7M3yp-DV69F32zdK7YJcNXpTunF2b">CSE373 2012 - Lecture 16 - Graph Algorithms (con’t 3) (video)</a></li>
 </ul>
 </li>
-<li><p><input disabled="" type="checkbox">  Graphs (review and more):</p>
+<li><p><input disabled="" type="checkbox"> 
+Graphs (review and more):</p>
 <ul>
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=Aa2sqUhIn-E&index=15&list=PLUl4u3cNGP61Oq3tWYp6V_F-5jb5L2iHb">6.006 Single-Source Shortest Paths Problem (video)</a></li>
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=2E7MmKv0Y24&index=16&list=PLUl4u3cNGP61Oq3tWYp6V_F-5jb5L2iHb">6.006 Dijkstra (video)</a></li>
@@ -1199,7 +1065,7 @@ I like using university lectures.
 <li><a target="_blank" rel="noopener" href="https://docs.google.com/open?id=0ByOwmqah_nuGNHEtcU5OekdDMkk">more flavor</a></li>
 </ul>
 </li>
-<li><input disabled="" type="checkbox"> O - <a target="_blank" rel="noopener" href="http://www.oodesign.com/open-close-principle.html">Open/Closed Principal</a>  | <a target="_blank" rel="noopener" href="https://en.wikipedia.org/wiki/Open/closed_principle">On production level Objects are ready for extension but not for modification</a><ul>
+<li><input disabled="" type="checkbox"> O - <a target="_blank" rel="noopener" href="http://www.oodesign.com/open-close-principle.html">Open&#x2F;Closed Principal</a>  | <a target="_blank" rel="noopener" href="https://en.wikipedia.org/wiki/Open/closed_principle">On production level Objects are ready for extension but not for modification</a><ul>
 <li><a target="_blank" rel="noopener" href="http://docs.google.com/a/cleancoder.com/viewer?a=v&pid=explorer&chrome=true&srcid=0BwhCYaYDn8EgN2M5MTkwM2EtNWFkZC00ZTI3LWFjZTUtNTFhZGZiYmUzODc1&hl=en">more flavor</a></li>
 </ul>
 </li>
@@ -1255,9 +1121,7 @@ I like using university lectures.
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://github.com/kamranahmedse/design-patterns-for-humans#structural-design-patterns">Design patterns for humans</a></li>
 </ul>
 </li>
-</ul>
-<ul>
-<li><h3 id="Combinatorics-n-choose-k-amp-Probability"><a href="#Combinatorics-n-choose-k-amp-Probability" class="headerlink" title="Combinatorics (n choose k) &amp; Probability"></a>Combinatorics (n choose k) &amp; Probability</h3><ul>
+<li><h3 id="Combinatorics-n-choose-k-Probability"><a href="#Combinatorics-n-choose-k-Probability" class="headerlink" title="Combinatorics (n choose k) &amp; Probability"></a>Combinatorics (n choose k) &amp; Probability</h3><ul>
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=8RRo6Ti9d0U">Math Skills: How to find Factorial, Permutation and Combination (Choose) (video)</a></li>
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=sZkAAk9Wwa4">Make School: Probability (video)</a></li>
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=dNaJg-mLobQ">Make School: More Probability and Markov Chains (video)</a></li>
@@ -1341,7 +1205,7 @@ I like using university lectures.
 <li><a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=LKe7xK0bF7o&list=PLCiOXwirraUCBE9i_ukL8_Kfg6XNv7Se8&index=2">Paging, segmentation and virtual memory (video)</a></li>
 <li><a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=uFKi2-J-6II&list=PLCiOXwirraUCBE9i_ukL8_Kfg6XNv7Se8&index=3">Interrupts (video)</a></li>
 <li><a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=-Gu5mYdKbu4&index=4&list=PLCiOXwirraUCBE9i_ukL8_Kfg6XNv7Se8">Scheduling (video)</a></li>
-<li>Process resource needs (memory: code, static storage, stack, heap, and also file descriptors, i/o)</li>
+<li>Process resource needs (memory: code, static storage, stack, heap, and also file descriptors, i&#x2F;o)</li>
 <li>Thread resource needs (shares above (minus stack) with other threads in the same process but each has its own pc, stack counter, registers, and stack)</li>
 <li>Forking is really copy on write (read-only) until the new process writes to memory, then it does a full copy.</li>
 <li>Context switching<ul>
@@ -1396,7 +1260,7 @@ I like using university lectures.
 <li>can be gleaned from Operating System videos</li>
 </ul>
 </li>
-<li><h3 id="String-searching-amp-manipulations"><a href="#String-searching-amp-manipulations" class="headerlink" title="String searching &amp; manipulations"></a>String searching &amp; manipulations</h3><ul>
+<li><h3 id="String-searching-manipulations"><a href="#String-searching-manipulations" class="headerlink" title="String searching &amp; manipulations"></a>String searching &amp; manipulations</h3><ul>
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.coursera.org/learn/algorithms-part2/lecture/TH18W/suffix-arrays">Sedgewick - Suffix Arrays (video)</a></li>
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.coursera.org/learn/algorithms-part2/home/week/4">Sedgewick - Substring Search (videos)</a><ul>
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.coursera.org/learn/algorithms-part2/lecture/n3ZpG/introduction-to-substring-search">1. Introduction to Substring Search</a></li>
@@ -1445,7 +1309,7 @@ I like using university lectures.
 <li><h3 id="Endianness"><a href="#Endianness" class="headerlink" title="Endianness"></a>Endianness</h3><ul>
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://web.archive.org/web/20180107141940/http://www.cs.umd.edu:80/class/sum2003/cmsc311/Notes/Data/endian.html">Big And Little Endian</a></li>
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=JrNF0KRAlyo">Big Endian Vs Little Endian (video)</a></li>
-<li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=oBSuXP-1Tc0">Big And Little Endian Inside/Out (video)</a><ul>
+<li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=oBSuXP-1Tc0">Big And Little Endian Inside&#x2F;Out (video)</a><ul>
 <li>Very technical talk for kernel devs. Don’t worry if most is over your head.</li>
 <li>The first half is enough.</li>
 </ul>
@@ -1457,11 +1321,11 @@ I like using university lectures.
 <li>otherwise, this is just good to know</li>
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.khanacademy.org/computing/computer-science/internet-intro">Khan Academy</a></li>
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=Vdc8TCESIg8">UDP and TCP: Comparison of Transport Protocols (video)</a></li>
-<li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=e5DEVa9eSN0">TCP/IP and the OSI Model Explained! (video)</a></li>
-<li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=nomyRJehhnM">Packet Transmission across the Internet. Networking &amp; TCP/IP tutorial. (video)</a></li>
+<li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=e5DEVa9eSN0">TCP&#x2F;IP and the OSI Model Explained! (video)</a></li>
+<li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=nomyRJehhnM">Packet Transmission across the Internet. Networking &amp; TCP&#x2F;IP tutorial. (video)</a></li>
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=WGJrLqtX7As">HTTP (video)</a></li>
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=S2iBR2ZlZf0">SSL and HTTPS (video)</a></li>
-<li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=Rp3iZUvXWlM">SSL/TLS (video)</a></li>
+<li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=Rp3iZUvXWlM">SSL&#x2F;TLS (video)</a></li>
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=E9FxNzv1Tr8">HTTP 2.0 (video)</a></li>
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.youtube.com/playlist?list=PLEbnTDJUr_IegfoqO4iPnPYQui46QqT0j">Video Series (21 videos) (video)</a></li>
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=t5xYI0jzOf4">Subnetting Demystified - Part 5 CIDR Notation (video)</a></li>
@@ -1480,10 +1344,7 @@ I like using university lectures.
 
 <p><strong>You can expect system design questions if you have 4+ years of experience.</strong></p>
 <ul>
-<li>Scalability and System Design are very large topics with many topics and resources, since<pre><code>there is a lot to consider when designing a software/hardware system that can scale.
-Expect to spend quite a bit of time on this.
-</code></pre>
-</li>
+<li>Scalability and System Design are very large topics with many topics and resources, since<br>there is a lot to consider when designing a software&#x2F;hardware system that can scale.<br>Expect to spend quite a bit of time on this.</li>
 <li>Considerations:<ul>
 <li>scalability<ul>
 <li>Distill large data sets to single values</li>
@@ -1607,7 +1468,7 @@ Expect to spend quite a bit of time on this.
 <li>ask how many requests per month</li>
 <li>ask how many requests per second (they may volunteer it or make you do the math)</li>
 <li>estimate reads vs. writes percentage</li>
-<li>keep 80/20 rule in mind when estimating</li>
+<li>keep 80&#x2F;20 rule in mind when estimating</li>
 <li>how much data written per second</li>
 <li>total storage required over 5 years</li>
 <li>how much data read per second</li>
@@ -1698,7 +1559,7 @@ It&#39;s nice if you want a refresher often.
 <p>See <a href="#book-list">Book List above</a></p>
 </details>
 
-<h2 id="Coding-exercises-challenges"><a href="#Coding-exercises-challenges" class="headerlink" title="Coding exercises/challenges"></a>Coding exercises/challenges</h2><details>
+<h2 id="Coding-exercises-challenges"><a href="#Coding-exercises-challenges" class="headerlink" title="Coding exercises&#x2F;challenges"></a>Coding exercises&#x2F;challenges</h2><details>
 <summary>Coding Question Practice</summary>
 
 <p>Once you’ve learned your brains out, put those brains to work.<br>Take coding challenges every day, as many as you can.</p>
@@ -1733,7 +1594,7 @@ It&#39;s nice if you want a refresher often.
 <p>Mock Interviews:</p>
 <ul>
 <li><a target="_blank" rel="noopener" href="http://www.gainlo.co/">Gainlo.co: Mock interviewers from big companies</a> - I used this and it helped me relax for the phone screen and on-site interview.</li>
-<li><a target="_blank" rel="noopener" href="https://www.pramp.com/">Pramp: Mock interviews from/with peers</a> - peer-to-peer model of practice interviews</li>
+<li><a target="_blank" rel="noopener" href="https://www.pramp.com/">Pramp: Mock interviews from&#x2F;with peers</a> - peer-to-peer model of practice interviews</li>
 <li><a target="_blank" rel="noopener" href="https://refdash.com/">Refdash: Mock interviews and expedited interviews</a> - also help candidates fast track by skipping multiple interviews with tech companies.</li>
 </ul>
 </details>
@@ -1753,21 +1614,21 @@ It&#39;s nice if you want a refresher often.
 <li>Why do you want this job?</li>
 <li>What’s a tough problem you’ve solved?</li>
 <li>Biggest challenges faced?</li>
-<li>Best/worst designs seen?</li>
+<li>Best&#x2F;worst designs seen?</li>
 <li>Ideas for improving an existing product.</li>
 <li>How do you work best, as an individual and as part of a team?</li>
 <li>Which of your skills or experiences would be assets in the role and why?</li>
-<li>What did you most enjoy at [job x / project y]?</li>
-<li>What was the biggest challenge you faced at [job x / project y]?</li>
-<li>What was the hardest bug you faced at [job x / project y]?</li>
-<li>What did you learn at [job x / project y]?</li>
-<li>What would you have done better at [job x / project y]?</li>
+<li>What did you most enjoy at [job x &#x2F; project y]?</li>
+<li>What was the biggest challenge you faced at [job x &#x2F; project y]?</li>
+<li>What was the hardest bug you faced at [job x &#x2F; project y]?</li>
+<li>What did you learn at [job x &#x2F; project y]?</li>
+<li>What would you have done better at [job x &#x2F; project y]?</li>
 </ul>
 <h2 id="Have-questions-for-the-interviewer"><a href="#Have-questions-for-the-interviewer" class="headerlink" title="Have questions for the interviewer"></a>Have questions for the interviewer</h2><pre><code>Some of mine (I already may know answer to but want their opinion or team perspective):
 </code></pre>
 <ul>
 <li>How large is your team?</li>
-<li>What does your dev cycle look like? Do you do waterfall/sprints/agile?</li>
+<li>What does your dev cycle look like? Do you do waterfall&#x2F;sprints&#x2F;agile?</li>
 <li>Are rushes to deadlines common? Or is there flexibility?</li>
 <li>How are decisions made in your team?</li>
 <li>How many meetings do you have per week?</li>
@@ -1805,7 +1666,7 @@ any software engineering job. You&#39;ll be a much more well-rounded software en
 <li>a modern option</li>
 </ul>
 </li>
-<li><p><a target="_blank" rel="noopener" href="https://en.wikipedia.org/wiki/TCP/IP_Illustrated">TCP/IP Illustrated Series</a></p>
+<li><p><a target="_blank" rel="noopener" href="https://en.wikipedia.org/wiki/TCP/IP_Illustrated">TCP&#x2F;IP Illustrated Series</a></p>
 </li>
 <li><p><a target="_blank" rel="noopener" href="https://www.amazon.com/gp/product/0596007124/">Head First Design Patterns</a></p>
 <ul>
@@ -1895,10 +1756,10 @@ any software engineering job. You&#39;ll be a much more well-rounded software en
 <li><a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=5givLEMcINQ&index=1&list=PL13bz4SHGmRxlZVmWQ9DvXo1fEg4UdGkr">Editing With vim 01 - Installation, Setup, and The Modes (video)</a></li>
 <li><a target="_blank" rel="noopener" href="http://vim-adventures.com/">VIM Adventures</a></li>
 <li>set of 4 videos:<ul>
-<li><a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=SI8TeVMX8pk">The vi/vim editor - Lesson 1</a></li>
-<li><a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=F3OO7ZIOaJE">The vi/vim editor - Lesson 2</a></li>
-<li><a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=ZYEccA_nMaI">The vi/vim editor - Lesson 3</a></li>
-<li><a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=1lYD5gwgZIA">The vi/vim editor - Lesson 4</a></li>
+<li><a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=SI8TeVMX8pk">The vi&#x2F;vim editor - Lesson 1</a></li>
+<li><a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=F3OO7ZIOaJE">The vi&#x2F;vim editor - Lesson 2</a></li>
+<li><a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=ZYEccA_nMaI">The vi&#x2F;vim editor - Lesson 3</a></li>
+<li><a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=1lYD5gwgZIA">The vi&#x2F;vim editor - Lesson 4</a></li>
 </ul>
 </li>
 <li><a target="_blank" rel="noopener" href="http://www.cs.yale.edu/homes/aspnes/classes/223/notes.html#Using_Vi_instead_of_Emacs">Using Vi Instead of Emacs</a></li>
@@ -1907,9 +1768,9 @@ any software engineering job. You&#39;ll be a much more well-rounded software en
 <li>emacs:<ul>
 <li><a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=hbmV1bnQ-i0">Basics Emacs Tutorial (video)</a></li>
 <li>set of 3 (videos):<ul>
-<li><a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=ujODL7MD04Q">Emacs Tutorial (Beginners) -Part 1- File commands, cut/copy/paste, cursor commands</a></li>
+<li><a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=ujODL7MD04Q">Emacs Tutorial (Beginners) -Part 1- File commands, cut&#x2F;copy&#x2F;paste, cursor commands</a></li>
 <li><a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=XWpsRupJ4II">Emacs Tutorial (Beginners) -Part 2- Buffer management, search, M-x grep and rgrep modes</a></li>
-<li><a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=paSgzPso-yc">Emacs Tutorial (Beginners) -Part 3- Expressions, Statements, ~/.emacs file and packages</a></li>
+<li><a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=paSgzPso-yc">Emacs Tutorial (Beginners) -Part 3- Expressions, Statements, ~&#x2F;.emacs file and packages</a></li>
 </ul>
 </li>
 <li><a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=JWD1Fpdd4Pc">Evil Mode: Or, How I Learned to Stop Worrying and Love Emacs (video)</a></li>
@@ -1939,13 +1800,13 @@ any software engineering job. You&#39;ll be a much more well-rounded software en
 <li><input disabled="" type="checkbox"> more about Markov processes:<ul>
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.coursera.org/learn/data-structures-optimizing-performance/lecture/waxgx/core-markov-text-generation">Core Markov Text Generation</a></li>
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.coursera.org/learn/data-structures-optimizing-performance/lecture/gZhiC/core-implementing-markov-text-generation">Core Implementing Markov Text Generation</a></li>
-<li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.coursera.org/learn/data-structures-optimizing-performance/lecture/EUjrq/project-markov-text-generation-walk-through">Project = Markov Text Generation Walk Through</a></li>
+<li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.coursera.org/learn/data-structures-optimizing-performance/lecture/EUjrq/project-markov-text-generation-walk-through">Project &#x3D; Markov Text Generation Walk Through</a></li>
 </ul>
 </li>
 <li>See more in MIT 6.050J Information and Entropy series below.</li>
 </ul>
 </li>
-<li><h3 id="Parity-amp-Hamming-Code-videos"><a href="#Parity-amp-Hamming-Code-videos" class="headerlink" title="Parity &amp; Hamming Code (videos)"></a>Parity &amp; Hamming Code (videos)</h3><ul>
+<li><h3 id="Parity-Hamming-Code-videos"><a href="#Parity-Hamming-Code-videos" class="headerlink" title="Parity &amp; Hamming Code (videos)"></a>Parity &amp; Hamming Code (videos)</h3><ul>
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=q-3BctoUpHE">Intro</a></li>
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=DdMcAUlxh1M">Parity</a></li>
 <li><input disabled="" type="checkbox"> Hamming Code:<ul>
@@ -1976,7 +1837,7 @@ any software engineering job. You&#39;ll be a much more well-rounded software en
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=Lto-ajuqW3w">Compression</a></li>
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=M5c_RFKVkko">Entropy in Compression</a></li>
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=umTbivyJoiI">Upside Down Trees (Huffman Trees)</a></li>
-<li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=DV8efuB3h2g">EXTRA BITS/TRITS - Huffman Trees</a></li>
+<li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=DV8efuB3h2g">EXTRA BITS&#x2F;TRITS - Huffman Trees</a></li>
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=goOa3DGezUA">Elegant Compression in Text (The LZ 77 Method)</a></li>
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=cCDCfoHTsaU">Text Compression Meets Probabilities</a></li>
 </ul>
@@ -2079,7 +1940,7 @@ any software engineering job. You&#39;ll be a much more well-rounded software en
 </li>
 <li><h3 id="Locality-Sensitive-Hashing"><a href="#Locality-Sensitive-Hashing" class="headerlink" title="Locality-Sensitive Hashing"></a>Locality-Sensitive Hashing</h3><ul>
 <li>used to determine the similarity of documents</li>
-<li>the opposite of MD5 or SHA which are used to determine if 2 documents/strings are exactly the same.</li>
+<li>the opposite of MD5 or SHA which are used to determine if 2 documents&#x2F;strings are exactly the same.</li>
 <li><a target="_blank" rel="noopener" href="http://ferd.ca/simhashing-hopefully-made-simple.html">Simhashing (hopefully) made simple</a></li>
 </ul>
 </li>
@@ -2095,28 +1956,31 @@ any software engineering job. You&#39;ll be a much more well-rounded software en
 <li><h3 id="Balanced-search-trees"><a href="#Balanced-search-trees" class="headerlink" title="Balanced search trees"></a>Balanced search trees</h3><ul>
 <li><p>Know at least one type of balanced binary tree (and know how it’s implemented):</p>
 </li>
-<li><p>“Among balanced search trees, AVL and 2/3 trees are now passé, and red-black trees seem to be more popular.<br>  A particularly interesting self-organizing data structure is the splay tree, which uses rotations<br>  to move any accessed key to the root.” - Skiena</p>
+<li><p>“Among balanced search trees, AVL and 2&#x2F;3 trees are now passé, and red-black trees seem to be more popular.<br>  A particularly interesting self-organizing data structure is the splay tree, which uses rotations<br>  to move any accessed key to the root.” - Skiena</p>
 </li>
 <li><p>Of these, I chose to implement a splay tree. From what I’ve read, you won’t implement a<br>  balanced search tree in your interview. But I wanted exposure to coding one up<br>  and let’s face it, splay trees are the bee’s knees. I did read a lot of red-black tree code.</p>
 <ul>
-<li>splay tree: insert, search, delete functions<br>If you end up implementing red/black tree try just these:</li>
+<li>splay tree: insert, search, delete functions<br>  If you end up implementing red&#x2F;black tree try just these:</li>
 <li>search and insertion functions, skipping delete</li>
 </ul>
 </li>
 <li><p>I want to learn more about B-Tree since it’s used so widely with very large data sets.</p>
 </li>
-<li><p><a target="_blank" rel="noopener" href="https://en.wikipedia.org/wiki/Self-balancing_binary_search_tree">Self-balancing binary search tree</a></p>
+<li><p><input disabled="" type="checkbox"> 
+<a target="_blank" rel="noopener" href="https://en.wikipedia.org/wiki/Self-balancing_binary_search_tree">Self-balancing binary search tree</a></p>
 </li>
-<li><p><strong>AVL trees</strong></p>
+<li><p><input disabled="" type="checkbox"> 
+<strong>AVL trees</strong></p>
 <ul>
 <li>In practice:<br>  From what I can tell, these aren’t used much in practice, but I could see where they would be:<br>  The AVL tree is another structure supporting O(log n) search, insertion, and removal. It is more rigidly<br>  balanced than red–black trees, leading to slower insertion and removal but faster retrieval. This makes it<br>  attractive for data structures that may be built once and loaded without reconstruction, such as language<br>  dictionaries (or program dictionaries, such as the opcodes of an assembler or interpreter).</li>
-<li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=FNeL18KsWPc&list=PLUl4u3cNGP61Oq3tWYp6V_F-5jb5L2iHb&index=6">MIT AVL Trees / AVL Sort (video)</a></li>
+<li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=FNeL18KsWPc&list=PLUl4u3cNGP61Oq3tWYp6V_F-5jb5L2iHb&index=6">MIT AVL Trees &#x2F; AVL Sort (video)</a></li>
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.coursera.org/learn/data-structures/lecture/Qq5E0/avl-trees">AVL Trees (video)</a></li>
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.coursera.org/learn/data-structures/lecture/PKEBC/avl-tree-implementation">AVL Tree Implementation (video)</a></li>
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.coursera.org/learn/data-structures/lecture/22BgE/split-and-merge">Split And Merge</a></li>
 </ul>
 </li>
-<li><p><strong>Splay trees</strong></p>
+<li><p><input disabled="" type="checkbox"> 
+<strong>Splay trees</strong></p>
 <ul>
 <li>In practice:<br>  Splay trees are typically used in the implementation of caches, memory allocators, routers, garbage collectors,<br>  data compression, ropes (replacement of string used for long text strings), in Windows NT (in the virtual memory,<br>  networking and file system code) etc.</li>
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://archive.org/details/ucberkeley_webcast_G5QIXywcJlY">CS 61B: Splay Trees (video)</a></li>
@@ -2127,7 +1991,8 @@ any software engineering job. You&#39;ll be a much more well-rounded software en
 </li>
 </ul>
 </li>
-<li><p><strong>Red/black trees</strong></p>
+<li><p><input disabled="" type="checkbox"> 
+<strong>Red&#x2F;black trees</strong></p>
 <ul>
 <li>these are a translation of a 2-3 tree (see below)</li>
 <li>In practice:<br>  Red–black trees offer worst-case guarantees for insertion time, deletion time, and search time.<br>  Not only does this make them valuable in time-sensitive applications such as real-time applications,<br>  but it makes them valuable building blocks in other data structures which provide worst-case guarantees;<br>  for example, many data structures used in computational geometry can be based on red–black trees, and<br>  the Completely Fair Scheduler used in current Linux kernels uses red–black trees. In the version 8 of Java,<br>  the Collection HashMap has been modified such that instead of using a LinkedList to store identical elements with poor<br>  hashcodes, a Red-Black tree is used.</li>
@@ -2137,7 +2002,8 @@ any software engineering job. You&#39;ll be a much more well-rounded software en
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.topcoder.com/community/competitive-programming/tutorials/an-introduction-to-binary-search-and-red-black-trees/">An Introduction To Binary Search And Red Black Tree</a></li>
 </ul>
 </li>
-<li><p><strong>2-3 search trees</strong></p>
+<li><p><input disabled="" type="checkbox"> 
+<strong>2-3 search trees</strong></p>
 <ul>
 <li>In practice:<br>  2-3 trees have faster inserts at the expense of slower searches (since height is more compared to AVL trees).</li>
 <li>You would use 2-3 tree very rarely because its implementation involves different types of nodes. Instead, people use Red Black trees.</li>
@@ -2146,7 +2012,8 @@ any software engineering job. You&#39;ll be a much more well-rounded software en
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=TOb1tuEZ2X4&index=5&list=PLUl4u3cNGP6317WaSNfmCvGym2ucw3oGp">2-3 Trees (student recitation) (video)</a></li>
 </ul>
 </li>
-<li><p><strong>2-3-4 Trees (aka 2-4 trees)</strong></p>
+<li><p><input disabled="" type="checkbox"> 
+<strong>2-3-4 Trees (aka 2-4 trees)</strong></p>
 <ul>
 <li>In practice:<br>  For every 2-4 tree, there are corresponding red–black trees with data elements in the same order. The insertion and deletion<br>  operations on 2-4 trees are also equivalent to color-flipping and rotations in red–black trees. This makes 2-4 trees an<br>  important tool for understanding the logic behind red–black trees, and this is why many introductory algorithm texts introduce<br>  2-4 trees just before red–black trees, even though <strong>2-4 trees are not often used in practice</strong>.</li>
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://archive.org/details/ucberkeley_webcast_zqrqYXkth6Q">CS 61B Lecture 26: Balanced Search Trees (video)</a></li>
@@ -2154,15 +2021,17 @@ any software engineering job. You&#39;ll be a much more well-rounded software en
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=2679VQ26Fp4&list=PLA5Lqm4uh9Bbq-E0ZnqTIa8LRaL77ica6&index=5">Top Down 234-Trees (video)</a></li>
 </ul>
 </li>
-<li><p><strong>N-ary (K-ary, M-ary) trees</strong></p>
+<li><p><input disabled="" type="checkbox"> 
+<strong>N-ary (K-ary, M-ary) trees</strong></p>
 <ul>
 <li>note: the N or K is the branching factor (max branches)</li>
-<li>binary trees are a 2-ary tree, with branching factor = 2</li>
+<li>binary trees are a 2-ary tree, with branching factor &#x3D; 2</li>
 <li>2-3 trees are 3-ary</li>
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://en.wikipedia.org/wiki/K-ary_tree">K-Ary Tree</a></li>
 </ul>
 </li>
-<li><p><strong>B-Trees</strong></p>
+<li><p><input disabled="" type="checkbox"> 
+<strong>B-Trees</strong></p>
 <ul>
 <li>fun fact: it’s a mystery, but the B could stand for Boeing, Balanced, or Bayer (co-inventor)</li>
 <li>In Practice:<br>  B-Trees are widely used in databases. Most modern filesystems use B-trees (or Variants). In addition to<br>  its use in databases, the B-tree is also used in filesystems to allow quick random access to an arbitrary<br>  block in a particular file. The basic problem is turning the file block i address into a disk block<br>  (or perhaps to a cylinder-head-sector) address.</li>
@@ -2170,16 +2039,11 @@ any software engineering job. You&#39;ll be a much more well-rounded software en
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=I22wEC1tTGo&list=PLA5Lqm4uh9Bbq-E0ZnqTIa8LRaL77ica6&index=6">Introduction to B-Trees (video)</a></li>
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=s3bCdZGrgpA&index=7&list=PLA5Lqm4uh9Bbq-E0ZnqTIa8LRaL77ica6">B-Tree Definition and Insertion (video)</a></li>
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=svfnVhJOfMc&index=8&list=PLA5Lqm4uh9Bbq-E0ZnqTIa8LRaL77ica6">B-Tree Deletion (video)</a></li>
-<li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=V3omVLzI0WE&index=7&list=PLUl4u3cNGP61hsJNdULdudlRL493b-XZf">MIT 6.851 - Memory Hierarchy Models (video)</a><pre><code>  - covers cache-oblivious B-Trees, very interesting data structures
-  - the first 37 minutes are very technical, may be skipped (B is block size, cache line size)
-</code></pre>
-</li>
+<li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=V3omVLzI0WE&index=7&list=PLUl4u3cNGP61hsJNdULdudlRL493b-XZf">MIT 6.851 - Memory Hierarchy Models (video)</a><br>  - covers cache-oblivious B-Trees, very interesting data structures<br>  - the first 37 minutes are very technical, may be skipped (B is block size, cache line size)</li>
 </ul>
 </li>
 </ul>
 </li>
-</ul>
-<ul>
 <li><h3 id="k-D-Trees"><a href="#k-D-Trees" class="headerlink" title="k-D Trees"></a>k-D Trees</h3><ul>
 <li>great for finding number of points in a rectangle or higher dimension object</li>
 <li>a good fit for k-nearest neighbors</li>
@@ -2199,7 +2063,7 @@ any software engineering job. You&#39;ll be a much more well-rounded software en
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=2vhN4Ice5jI">Network Flows (video)</a></li>
 </ul>
 </li>
-<li><h3 id="Disjoint-Sets-amp-Union-Find"><a href="#Disjoint-Sets-amp-Union-Find" class="headerlink" title="Disjoint Sets &amp; Union Find"></a>Disjoint Sets &amp; Union Find</h3><ul>
+<li><h3 id="Disjoint-Sets-Union-Find"><a href="#Disjoint-Sets-Union-Find" class="headerlink" title="Disjoint Sets &amp; Union Find"></a>Disjoint Sets &amp; Union Find</h3><ul>
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://archive.org/details/ucberkeley_webcast_MAEGXTwmUsI">UCB 61B - Disjoint Sets; Sorting &amp; selection (video)</a></li>
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.coursera.org/learn/algorithms-part1/home/week/1">Sedgewick Algorithms - Union-Find (6 videos)</a></li>
 </ul>
@@ -2246,13 +2110,10 @@ any software engineering job. You&#39;ll be a much more well-rounded software en
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.tensorflow.org/versions/r0.11/tutorials/index.html">Tensorflow Tutorials</a></li>
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="http://www.analyticsvidhya.com/blog/2016/04/neural-networks-python-theano/">Practical Guide to implementing Neural Networks in Python (using Theano)</a></li>
 <li>Courses:<ul>
-<li><a target="_blank" rel="noopener" href="https://www.coursera.org/learn/machine-learning">Great starter course: Machine Learning</a><pre><code>- [videos only](https://www.youtube.com/playlist?list=PLZ9qNFMHZ-A4rycgrgOYma6zxF4BZGGPW)
-- see videos 12-18 for a review of linear algebra (14 and 15 are duplicates)
-</code></pre>
-</li>
+<li><a target="_blank" rel="noopener" href="https://www.coursera.org/learn/machine-learning">Great starter course: Machine Learning</a><br>- <a target="_blank" rel="noopener" href="https://www.youtube.com/playlist?list=PLZ9qNFMHZ-A4rycgrgOYma6zxF4BZGGPW">videos only</a><br>- see videos 12-18 for a review of linear algebra (14 and 15 are duplicates)</li>
 <li><a target="_blank" rel="noopener" href="https://www.coursera.org/learn/neural-networks">Neural Networks for Machine Learning</a></li>
 <li><a target="_blank" rel="noopener" href="https://www.udacity.com/course/deep-learning--ud730">Google’s Deep Learning Nanodegree</a></li>
-<li><a target="_blank" rel="noopener" href="https://www.udacity.com/course/machine-learning-engineer-nanodegree-by-google--nd009">Google/Kaggle Machine Learning Engineer Nanodegree</a></li>
+<li><a target="_blank" rel="noopener" href="https://www.udacity.com/course/machine-learning-engineer-nanodegree-by-google--nd009">Google&#x2F;Kaggle Machine Learning Engineer Nanodegree</a></li>
 <li><a target="_blank" rel="noopener" href="https://www.udacity.com/drive">Self-Driving Car Engineer Nanodegree</a></li>
 <li><a target="_blank" rel="noopener" href="http://www.thisismetis.com/explore-data-science">Metis Online Course ($99 for 2 months)</a></li>
 </ul>
@@ -2282,7 +2143,8 @@ above because it&#39;s just too much. It&#39;s easy to overdo it on a subject.
 You want to get hired in this century, right?
 </code></pre>
 <ul>
-<li><p><strong>Union-Find</strong></p>
+<li><p><input disabled="" type="checkbox"> 
+<strong>Union-Find</strong></p>
 <ul>
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.coursera.org/learn/data-structures/lecture/JssSY/overview">Overview</a></li>
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.coursera.org/learn/data-structures/lecture/EM5D0/naive-implementations">Naive Implementation</a></li>
@@ -2292,7 +2154,8 @@ You want to get hired in this century, right?
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.coursera.org/learn/data-structures/lecture/GQQLN/analysis-optional">Analysis Options</a></li>
 </ul>
 </li>
-<li><p><strong>More Dynamic Programming</strong> (videos)</p>
+<li><p><input disabled="" type="checkbox"> 
+<strong>More Dynamic Programming</strong> (videos)</p>
 <ul>
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=OQ5jsbhAv_M&list=PLUl4u3cNGP61Oq3tWYp6V_F-5jb5L2iHb&index=19">6.006: Dynamic Programming I: Fibonacci, Shortest Paths</a></li>
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=ENyox7kNKeY&list=PLUl4u3cNGP61Oq3tWYp6V_F-5jb5L2iHb&index=20">6.006: Dynamic Programming II: Text Justification, Blackjack</a></li>
@@ -2303,13 +2166,15 @@ You want to get hired in this century, right?
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=krZI60lKPek&list=PLUl4u3cNGP6317WaSNfmCvGym2ucw3oGp&index=12">6.046: Dynamic Programming (student recitation)</a></li>
 </ul>
 </li>
-<li><p><strong>Advanced Graph Processing</strong> (videos)</p>
+<li><p><input disabled="" type="checkbox"> 
+<strong>Advanced Graph Processing</strong> (videos)</p>
 <ul>
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=mUBmcbbJNf4&list=PLUl4u3cNGP6317WaSNfmCvGym2ucw3oGp&index=27">Synchronous Distributed Algorithms: Symmetry-Breaking. Shortest-Paths Spanning Trees</a></li>
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=kQ-UQAzcnzA&list=PLUl4u3cNGP6317WaSNfmCvGym2ucw3oGp&index=28">Asynchronous Distributed Algorithms: Shortest-Paths Spanning Trees</a></li>
 </ul>
 </li>
-<li><p><input disabled="" type="checkbox">  MIT <strong>Probability</strong> (mathy, and go slowly, which is good for mathy things) (videos):</p>
+<li><p><input disabled="" type="checkbox"> 
+MIT <strong>Probability</strong> (mathy, and go slowly, which is good for mathy things) (videos):</p>
 <ul>
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=SmFwFdESMHI&index=18&list=PLB7540DEDD482705B">MIT 6.042J - Probability Introduction</a></li>
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=E6FbvM-FGZ8&index=19&list=PLB7540DEDD482705B">MIT 6.042J - Conditional Probability</a></li>
@@ -2321,9 +2186,11 @@ You want to get hired in this century, right?
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=56iFMY8QW2k&list=PLB7540DEDD482705B&index=25">MIT 6.042J - Random Walks</a></li>
 </ul>
 </li>
-<li><p><a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=oDniZCmNmNw&list=PLFDnELG9dpVxQCxuD-9BSy2E7BWY3t5Sm&index=19">Simonson: Approximation Algorithms (video)</a></p>
+<li><p><input disabled="" type="checkbox"> 
+<a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=oDniZCmNmNw&list=PLFDnELG9dpVxQCxuD-9BSy2E7BWY3t5Sm&index=19">Simonson: Approximation Algorithms (video)</a></p>
 </li>
-<li><p><strong>String Matching</strong></p>
+<li><p><input disabled="" type="checkbox"> 
+<strong>String Matching</strong></p>
 <ul>
 <li><input disabled="" type="checkbox"> Rabin-Karp (videos):<ul>
 <li><a target="_blank" rel="noopener" href="https://www.coursera.org/learn/data-structures/lecture/c0Qkw/rabin-karps-algorithm">Rabin Karps Algorithm</a></li>
@@ -2350,7 +2217,8 @@ You want to get hired in this century, right?
 </li>
 </ul>
 </li>
-<li><p><strong>Sorting</strong></p>
+<li><p><input disabled="" type="checkbox"> 
+<strong>Sorting</strong></p>
 <ul>
 <li><input disabled="" type="checkbox"> Stanford lectures on sorting:<ul>
 <li><input disabled="" type="checkbox"> <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=ENp00xylP7c&index=15&list=PLFE6E58F856038C69">Lecture 15 | Programming Abstractions (video)</a></li>
@@ -2379,69 +2247,98 @@ You want to get hired in this century, right?
 <summary>Video Series</summary>
 
 <ul>
-<li><p><a target="_blank" rel="noopener" href="https://www.youtube.com/playlist?list=PLrmLmBdmIlpsHaNTPP_jHHDx_os9ItYXr">List of individual Dynamic Programming problems (each is short)</a></p>
+<li><p><input disabled="" type="checkbox"> 
+<a target="_blank" rel="noopener" href="https://www.youtube.com/playlist?list=PLrmLmBdmIlpsHaNTPP_jHHDx_os9ItYXr">List of individual Dynamic Programming problems (each is short)</a></p>
 </li>
-<li><p><a target="_blank" rel="noopener" href="https://www.youtube.com/playlist?list=PL038BE01D3BAEFDB0">x86 Architecture, Assembly, Applications (11 videos)</a></p>
+<li><p><input disabled="" type="checkbox"> 
+<a target="_blank" rel="noopener" href="https://www.youtube.com/playlist?list=PL038BE01D3BAEFDB0">x86 Architecture, Assembly, Applications (11 videos)</a></p>
 </li>
-<li><p><a target="_blank" rel="noopener" href="https://www.youtube.com/playlist?list=PLE7DDD91010BC51F8">MIT 18.06 Linear Algebra, Spring 2005 (35 videos)</a></p>
+<li><p><input disabled="" type="checkbox"> 
+<a target="_blank" rel="noopener" href="https://www.youtube.com/playlist?list=PLE7DDD91010BC51F8">MIT 18.06 Linear Algebra, Spring 2005 (35 videos)</a></p>
 </li>
-<li><p><a target="_blank" rel="noopener" href="https://www.youtube.com/playlist?list=PL3B08AE665AB9002A">Excellent - MIT Calculus Revisited: Single Variable Calculus</a></p>
+<li><p><input disabled="" type="checkbox"> 
+<a target="_blank" rel="noopener" href="https://www.youtube.com/playlist?list=PL3B08AE665AB9002A">Excellent - MIT Calculus Revisited: Single Variable Calculus</a></p>
 </li>
-<li><p><a target="_blank" rel="noopener" href="http://www.infocobuild.com/education/audio-video-courses/computer-science/cs70-spring2015-berkeley.html">Computer Science 70, 001 - Spring 2015 - Discrete Mathematics and Probability Theory</a></p>
+<li><p><input disabled="" type="checkbox"> 
+<a target="_blank" rel="noopener" href="http://www.infocobuild.com/education/audio-video-courses/computer-science/cs70-spring2015-berkeley.html">Computer Science 70, 001 - Spring 2015 - Discrete Mathematics and Probability Theory</a></p>
 </li>
-<li><p><a target="_blank" rel="noopener" href="https://www.youtube.com/playlist?list=PL3o9D4Dl2FJ9q0_gtFXPh_H4POI5dK0yG">Discrete Mathematics by Shai Simonson (19 videos)</a></p>
+<li><p><input disabled="" type="checkbox"> 
+<a target="_blank" rel="noopener" href="https://www.youtube.com/playlist?list=PL3o9D4Dl2FJ9q0_gtFXPh_H4POI5dK0yG">Discrete Mathematics by Shai Simonson (19 videos)</a></p>
 </li>
-<li><p><a target="_blank" rel="noopener" href="https://www.youtube.com/playlist?list=PLGxuz-nmYlQPOc4w1Kp2MZrdqOOm4Jxeo">Discrete Mathematics Part 1 by Sarada Herke (5 videos)</a></p>
+<li><p><input disabled="" type="checkbox"> 
+<a target="_blank" rel="noopener" href="https://www.youtube.com/playlist?list=PLGxuz-nmYlQPOc4w1Kp2MZrdqOOm4Jxeo">Discrete Mathematics Part 1 by Sarada Herke (5 videos)</a></p>
 </li>
-<li><p><input disabled="" type="checkbox">  CSE373 - Analysis of Algorithms (25 videos)</p>
+<li><p><input disabled="" type="checkbox"> 
+CSE373 - Analysis of Algorithms (25 videos)</p>
 <ul>
 <li><a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=ZFjhkohHdAA&list=PLOtl7M3yp-DV69F32zdK7YJcNXpTunF2b&index=1">Skiena lectures from Algorithm Design Manual</a></li>
 </ul>
 </li>
-<li><p><a target="_blank" rel="noopener" href="https://archive.org/details/ucberkeley-webcast-PL-XXv-cvA_iAlnI-BQr9hjqADPBtujFJd">UC Berkeley 61B (Spring 2014): Data Structures (25 videos)</a></p>
+<li><p><input disabled="" type="checkbox"> 
+<a target="_blank" rel="noopener" href="https://archive.org/details/ucberkeley-webcast-PL-XXv-cvA_iAlnI-BQr9hjqADPBtujFJd">UC Berkeley 61B (Spring 2014): Data Structures (25 videos)</a></p>
 </li>
-<li><p><a target="_blank" rel="noopener" href="https://archive.org/details/ucberkeley-webcast-PL4BBB74C7D2A1049C">UC Berkeley 61B (Fall 2006): Data Structures (39 videos)</a></p>
+<li><p><input disabled="" type="checkbox"> 
+<a target="_blank" rel="noopener" href="https://archive.org/details/ucberkeley-webcast-PL4BBB74C7D2A1049C">UC Berkeley 61B (Fall 2006): Data Structures (39 videos)</a></p>
 </li>
-<li><p><a target="_blank" rel="noopener" href="https://archive.org/details/ucberkeley-webcast-PL-XXv-cvA_iCl2-D-FS5mk0jFF6cYSJs_">UC Berkeley 61C: Machine Structures (26 videos)</a></p>
+<li><p><input disabled="" type="checkbox"> 
+<a target="_blank" rel="noopener" href="https://archive.org/details/ucberkeley-webcast-PL-XXv-cvA_iCl2-D-FS5mk0jFF6cYSJs_">UC Berkeley 61C: Machine Structures (26 videos)</a></p>
 </li>
-<li><p><a target="_blank" rel="noopener" href="https://www.youtube.com/playlist?list=PLJ9pm_Rc9HesnkwKlal_buSIHA-jTZMpO">OOSE: Software Dev Using UML and Java (21 videos)</a></p>
+<li><p><input disabled="" type="checkbox"> 
+<a target="_blank" rel="noopener" href="https://www.youtube.com/playlist?list=PLJ9pm_Rc9HesnkwKlal_buSIHA-jTZMpO">OOSE: Software Dev Using UML and Java (21 videos)</a></p>
 </li>
-<li><p><del><a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=UH0QYvtP7Rk&index=20&list=PLkFD6_40KJIwEiwQx1dACXwh-2Fuo32qr">UC Berkeley CS 152: Computer Architecture and Engineering (20 videos)</a></del></p>
+<li><p><input disabled="" type="checkbox"> 
+<del><a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=UH0QYvtP7Rk&index=20&list=PLkFD6_40KJIwEiwQx1dACXwh-2Fuo32qr">UC Berkeley CS 152: Computer Architecture and Engineering (20 videos)</a></del></p>
 </li>
-<li><p><a target="_blank" rel="noopener" href="https://www.youtube.com/playlist?list=PLrRW1w6CGAcXbMtDFj205vALOGmiRc82-">MIT 6.004: Computation Structures (49 videos)</a></p>
+<li><p><input disabled="" type="checkbox"> 
+<a target="_blank" rel="noopener" href="https://www.youtube.com/playlist?list=PLrRW1w6CGAcXbMtDFj205vALOGmiRc82-">MIT 6.004: Computation Structures (49 videos)</a></p>
 </li>
-<li><p><a target="_blank" rel="noopener" href="https://www.youtube.com/playlist?list=PL5PHm2jkkXmi5CxxI7b3JCL1TWybTDtKq">Carnegie Mellon - Computer Architecture Lectures (39 videos)</a></p>
+<li><p><input disabled="" type="checkbox"> 
+<a target="_blank" rel="noopener" href="https://www.youtube.com/playlist?list=PL5PHm2jkkXmi5CxxI7b3JCL1TWybTDtKq">Carnegie Mellon - Computer Architecture Lectures (39 videos)</a></p>
 </li>
-<li><p><a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=HtSuA80QTyo&list=PLUl4u3cNGP61Oq3tWYp6V_F-5jb5L2iHb&nohtml5=False">MIT 6.006: Intro to Algorithms (47 videos)</a></p>
+<li><p><input disabled="" type="checkbox"> 
+<a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=HtSuA80QTyo&list=PLUl4u3cNGP61Oq3tWYp6V_F-5jb5L2iHb&nohtml5=False">MIT 6.006: Intro to Algorithms (47 videos)</a></p>
 </li>
-<li><p><a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=zm2VP0kHl1M&list=PL6535748F59DCA484">MIT 6.033: Computer System Engineering (22 videos)</a></p>
+<li><p><input disabled="" type="checkbox"> 
+<a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=zm2VP0kHl1M&list=PL6535748F59DCA484">MIT 6.033: Computer System Engineering (22 videos)</a></p>
 </li>
-<li><p><a target="_blank" rel="noopener" href="https://www.youtube.com/playlist?list=PLUl4u3cNGP63gFHB6xb-kVBiQHYe_4hSi">MIT 6.034 Artificial Intelligence, Fall 2010 (30 videos)</a></p>
+<li><p><input disabled="" type="checkbox"> 
+<a target="_blank" rel="noopener" href="https://www.youtube.com/playlist?list=PLUl4u3cNGP63gFHB6xb-kVBiQHYe_4hSi">MIT 6.034 Artificial Intelligence, Fall 2010 (30 videos)</a></p>
 </li>
-<li><p><a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=L3LMbpZIKhQ&list=PLB7540DEDD482705B">MIT 6.042J: Mathematics for Computer Science, Fall 2010 (25 videos)</a></p>
+<li><p><input disabled="" type="checkbox"> 
+<a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=L3LMbpZIKhQ&list=PLB7540DEDD482705B">MIT 6.042J: Mathematics for Computer Science, Fall 2010 (25 videos)</a></p>
 </li>
-<li><p><a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=2P-yW7LQr08&list=PLUl4u3cNGP6317WaSNfmCvGym2ucw3oGp">MIT 6.046: Design and Analysis of Algorithms (34 videos)</a></p>
+<li><p><input disabled="" type="checkbox"> 
+<a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=2P-yW7LQr08&list=PLUl4u3cNGP6317WaSNfmCvGym2ucw3oGp">MIT 6.046: Design and Analysis of Algorithms (34 videos)</a></p>
 </li>
-<li><p><a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=phxsQrZQupo&list=PL_2Bwul6T-A7OldmhGODImZL8KEVE38X7">MIT 6.050J: Information and Entropy, Spring 2008 (19 videos)</a></p>
+<li><p><input disabled="" type="checkbox"> 
+<a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=phxsQrZQupo&list=PL_2Bwul6T-A7OldmhGODImZL8KEVE38X7">MIT 6.050J: Information and Entropy, Spring 2008 (19 videos)</a></p>
 </li>
-<li><p><a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=T0yzrZL1py0&list=PLUl4u3cNGP61hsJNdULdudlRL493b-XZf&index=1">MIT 6.851: Advanced Data Structures (22 videos)</a></p>
+<li><p><input disabled="" type="checkbox"> 
+<a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=T0yzrZL1py0&list=PLUl4u3cNGP61hsJNdULdudlRL493b-XZf&index=1">MIT 6.851: Advanced Data Structures (22 videos)</a></p>
 </li>
-<li><p><a target="_blank" rel="noopener" href="https://www.youtube.com/playlist?list=PL6ogFv-ieghdoGKGg2Bik3Gl1glBTEu8c">MIT 6.854: Advanced Algorithms, Spring 2016 (24 videos)</a></p>
+<li><p><input disabled="" type="checkbox"> 
+<a target="_blank" rel="noopener" href="https://www.youtube.com/playlist?list=PL6ogFv-ieghdoGKGg2Bik3Gl1glBTEu8c">MIT 6.854: Advanced Algorithms, Spring 2016 (24 videos)</a></p>
 </li>
-<li><p><a target="_blank" rel="noopener" href="https://www.youtube.com/playlist?list=PL2SOU6wwxB0uP4rJgf5ayhHWgw7akUWSf">Harvard COMPSCI 224: Advanced Algorithms (25 videos)</a></p>
+<li><p><input disabled="" type="checkbox"> 
+<a target="_blank" rel="noopener" href="https://www.youtube.com/playlist?list=PL2SOU6wwxB0uP4rJgf5ayhHWgw7akUWSf">Harvard COMPSCI 224: Advanced Algorithms (25 videos)</a></p>
 </li>
-<li><p><a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=GqmQg-cszw4&index=1&list=PLUl4u3cNGP62K2DjQLRxDNRi0z2IRWnNh">MIT 6.858 Computer Systems Security, Fall 2014</a></p>
+<li><p><input disabled="" type="checkbox"> 
+<a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=GqmQg-cszw4&index=1&list=PLUl4u3cNGP62K2DjQLRxDNRi0z2IRWnNh">MIT 6.858 Computer Systems Security, Fall 2014</a></p>
 </li>
-<li><p><a target="_blank" rel="noopener" href="https://www.youtube.com/view_play_list?p=9D558D49CA734A02">Stanford: Programming Paradigms (27 videos)</a></p>
+<li><p><input disabled="" type="checkbox"> 
+<a target="_blank" rel="noopener" href="https://www.youtube.com/view_play_list?p=9D558D49CA734A02">Stanford: Programming Paradigms (27 videos)</a></p>
 </li>
-<li><p><a target="_blank" rel="noopener" href="https://www.youtube.com/playlist?list=PL6N5qY2nvvJE8X75VkXglSrVhLv1tVcfy">Introduction to Cryptography by Christof Paar</a></p>
+<li><p><input disabled="" type="checkbox"> 
+<a target="_blank" rel="noopener" href="https://www.youtube.com/playlist?list=PL6N5qY2nvvJE8X75VkXglSrVhLv1tVcfy">Introduction to Cryptography by Christof Paar</a></p>
 <ul>
 <li><a target="_blank" rel="noopener" href="http://www.crypto-textbook.com/">Course Website along with Slides and Problem Sets</a></li>
 </ul>
 </li>
-<li><p><a target="_blank" rel="noopener" href="https://www.youtube.com/playlist?list=PLLssT5z_DsK9JDLcT8T62VtzwyW9LNepV">Mining Massive Datasets - Stanford University (94 videos)</a></p>
+<li><p><input disabled="" type="checkbox"> 
+<a target="_blank" rel="noopener" href="https://www.youtube.com/playlist?list=PLLssT5z_DsK9JDLcT8T62VtzwyW9LNepV">Mining Massive Datasets - Stanford University (94 videos)</a></p>
 </li>
-<li><p><a target="_blank" rel="noopener" href="https://www.youtube.com/user/DrSaradaHerke/playlists?shelf_id=5&view=50&sort=dd">Graph Theory by Sarada Herke (67 videos)</a></p>
+<li><p><input disabled="" type="checkbox"> 
+<a target="_blank" rel="noopener" href="https://www.youtube.com/user/DrSaradaHerke/playlists?shelf_id=5&view=50&sort=dd">Graph Theory by Sarada Herke (67 videos)</a></p>
 </li>
 </ul>
 </details>
@@ -2502,107 +2399,16 @@ You want to get hired in this century, right?
 </ul>
 </details>
 
-<h2 id="LICENSE"><a href="#LICENSE" class="headerlink" title="LICENSE"></a>LICENSE</h2><p><a href="./LICENSE.txt">CC-BY-SA-4.0</a></p>
-
-  </div>
-</article>
-
-
-
-      </div>
-      
-       <div id="footer-post-container">
-  <div id="footer-post">
-
-    <div id="nav-footer" style="display: none">
-      <ul>
-         
-          <li><a href="/">Home</a></li>
-         
-          <li><a href="/archives/">Writing</a></li>
-         
-          <li><a target="_blank" rel="noopener" href="http://github.com/ccrocc">Projects</a></li>
-        
-      </ul>
-    </div>
-
-    <div id="toc-footer" style="display: none">
-      <ol class="toc"><li class="toc-item toc-level-1"><a class="toc-link" href="#Coding-Interview-University"><span class="toc-number">1.</span> <span class="toc-text">Coding Interview University</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#What-is-it"><span class="toc-number">1.1.</span> <span class="toc-text">What is it?</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Table-of-Contents"><span class="toc-number">1.2.</span> <span class="toc-text">Table of Contents</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Why-use-it"><span class="toc-number">1.3.</span> <span class="toc-text">Why use it?</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#How-to-use-it"><span class="toc-number">1.4.</span> <span class="toc-text">How to use it</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Don%E2%80%99t-feel-you-aren%E2%80%99t-smart-enough"><span class="toc-number">1.5.</span> <span class="toc-text">Don’t feel you aren’t smart enough</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#About-Video-Resources"><span class="toc-number">1.6.</span> <span class="toc-text">About Video Resources</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Interview-Process-amp-General-Interview-Prep"><span class="toc-number">1.7.</span> <span class="toc-text">Interview Process &amp; General Interview Prep</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Pick-One-Language-for-the-Interview"><span class="toc-number">1.8.</span> <span class="toc-text">Pick One Language for the Interview</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Book-List"><span class="toc-number">1.9.</span> <span class="toc-text">Book List</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#Interview-Prep"><span class="toc-number">1.9.1.</span> <span class="toc-text">Interview Prep</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Computer-Architecture"><span class="toc-number">1.9.2.</span> <span class="toc-text">Computer Architecture</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Language-Specific"><span class="toc-number">1.9.3.</span> <span class="toc-text">Language Specific</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#C"><span class="toc-number">1.9.4.</span> <span class="toc-text">C++</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Java"><span class="toc-number">1.9.5.</span> <span class="toc-text">Java</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Python"><span class="toc-number">1.9.6.</span> <span class="toc-text">Python</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Before-you-Get-Started"><span class="toc-number">1.10.</span> <span class="toc-text">Before you Get Started</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#1-You-Won%E2%80%99t-Remember-it-All"><span class="toc-number">1.10.1.</span> <span class="toc-text">1. You Won’t Remember it All</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#2-Use-Flashcards"><span class="toc-number">1.10.2.</span> <span class="toc-text">2. Use Flashcards</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#3-Review-review-review"><span class="toc-number">1.10.3.</span> <span class="toc-text">3. Review, review, review</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#4-Focus"><span class="toc-number">1.10.4.</span> <span class="toc-text">4. Focus</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#What-you-won%E2%80%99t-see-covered"><span class="toc-number">1.11.</span> <span class="toc-text">What you won’t see covered</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#The-Daily-Plan"><span class="toc-number">1.12.</span> <span class="toc-text">The Daily Plan</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Prerequisite-Knowledge"><span class="toc-number">1.13.</span> <span class="toc-text">Prerequisite Knowledge</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Algorithmic-complexity-Big-O-Asymptotic-analysis"><span class="toc-number">1.14.</span> <span class="toc-text">Algorithmic complexity &#x2F; Big-O &#x2F; Asymptotic analysis</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Data-Structures"><span class="toc-number">1.15.</span> <span class="toc-text">Data Structures</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#Arrays"><span class="toc-number">1.15.1.</span> <span class="toc-text">Arrays</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Linked-Lists"><span class="toc-number">1.15.2.</span> <span class="toc-text">Linked Lists</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Stack"><span class="toc-number">1.15.3.</span> <span class="toc-text">Stack</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Queue"><span class="toc-number">1.15.4.</span> <span class="toc-text">Queue</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Hash-table"><span class="toc-number">1.15.5.</span> <span class="toc-text">Hash table</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#More-Knowledge"><span class="toc-number">1.16.</span> <span class="toc-text">More Knowledge</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#Binary-search"><span class="toc-number">1.16.1.</span> <span class="toc-text">Binary search</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Bitwise-operations"><span class="toc-number">1.16.2.</span> <span class="toc-text">Bitwise operations</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Trees"><span class="toc-number">1.17.</span> <span class="toc-text">Trees</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#Trees-Notes-amp-Background"><span class="toc-number">1.17.1.</span> <span class="toc-text">Trees - Notes &amp; Background</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Binary-search-trees-BSTs"><span class="toc-number">1.17.2.</span> <span class="toc-text">Binary search trees: BSTs</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Heap-Priority-Queue-Binary-Heap"><span class="toc-number">1.17.3.</span> <span class="toc-text">Heap &#x2F; Priority Queue &#x2F; Binary Heap</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Sorting"><span class="toc-number">1.18.</span> <span class="toc-text">Sorting</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Graphs"><span class="toc-number">1.19.</span> <span class="toc-text">Graphs</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Even-More-Knowledge"><span class="toc-number">1.20.</span> <span class="toc-text">Even More Knowledge</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#Recursion"><span class="toc-number">1.20.1.</span> <span class="toc-text">Recursion</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Dynamic-Programming"><span class="toc-number">1.20.2.</span> <span class="toc-text">Dynamic Programming</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Object-Oriented-Programming"><span class="toc-number">1.20.3.</span> <span class="toc-text">Object-Oriented Programming</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Design-patterns"><span class="toc-number">1.20.4.</span> <span class="toc-text">Design patterns</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Combinatorics-n-choose-k-amp-Probability"><span class="toc-number">1.20.5.</span> <span class="toc-text">Combinatorics (n choose k) &amp; Probability</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#NP-NP-Complete-and-Approximation-Algorithms"><span class="toc-number">1.20.6.</span> <span class="toc-text">NP, NP-Complete and Approximation Algorithms</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Caches"><span class="toc-number">1.20.7.</span> <span class="toc-text">Caches</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Processes-and-Threads"><span class="toc-number">1.20.8.</span> <span class="toc-text">Processes and Threads</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Testing"><span class="toc-number">1.20.9.</span> <span class="toc-text">Testing</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Scheduling"><span class="toc-number">1.20.10.</span> <span class="toc-text">Scheduling</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#String-searching-amp-manipulations"><span class="toc-number">1.20.11.</span> <span class="toc-text">String searching &amp; manipulations</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Tries"><span class="toc-number">1.20.12.</span> <span class="toc-text">Tries</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Floating-Point-Numbers"><span class="toc-number">1.20.13.</span> <span class="toc-text">Floating Point Numbers</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Unicode"><span class="toc-number">1.20.14.</span> <span class="toc-text">Unicode</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Endianness"><span class="toc-number">1.20.15.</span> <span class="toc-text">Endianness</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Networking"><span class="toc-number">1.20.16.</span> <span class="toc-text">Networking</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#System-Design-Scalability-Data-Handling"><span class="toc-number">1.21.</span> <span class="toc-text">System Design, Scalability, Data Handling</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Final-Review"><span class="toc-number">1.22.</span> <span class="toc-text">Final Review</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Coding-Question-Practice"><span class="toc-number">1.23.</span> <span class="toc-text">Coding Question Practice</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Coding-exercises-challenges"><span class="toc-number">1.24.</span> <span class="toc-text">Coding exercises&#x2F;challenges</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Once-you%E2%80%99re-closer-to-the-interview"><span class="toc-number">1.25.</span> <span class="toc-text">Once you’re closer to the interview</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Your-Resume"><span class="toc-number">1.26.</span> <span class="toc-text">Your Resume</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Be-thinking-of-for-when-the-interview-comes"><span class="toc-number">1.27.</span> <span class="toc-text">Be thinking of for when the interview comes</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Have-questions-for-the-interviewer"><span class="toc-number">1.28.</span> <span class="toc-text">Have questions for the interviewer</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Once-You%E2%80%99ve-Got-The-Job"><span class="toc-number">1.29.</span> <span class="toc-text">Once You’ve Got The Job</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Additional-Books"><span class="toc-number">1.30.</span> <span class="toc-text">Additional Books</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Additional-Learning"><span class="toc-number">1.31.</span> <span class="toc-text">Additional Learning</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#Compilers"><span class="toc-number">1.31.1.</span> <span class="toc-text">Compilers</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Emacs-and-vi-m"><span class="toc-number">1.31.2.</span> <span class="toc-text">Emacs and vi(m)</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Unix-command-line-tools"><span class="toc-number">1.31.3.</span> <span class="toc-text">Unix command line tools</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Information-theory-videos"><span class="toc-number">1.31.4.</span> <span class="toc-text">Information theory (videos)</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Parity-amp-Hamming-Code-videos"><span class="toc-number">1.31.5.</span> <span class="toc-text">Parity &amp; Hamming Code (videos)</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Entropy"><span class="toc-number">1.31.6.</span> <span class="toc-text">Entropy</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Cryptography"><span class="toc-number">1.31.7.</span> <span class="toc-text">Cryptography</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Compression"><span class="toc-number">1.31.8.</span> <span class="toc-text">Compression</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Computer-Security"><span class="toc-number">1.31.9.</span> <span class="toc-text">Computer Security</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Garbage-collection"><span class="toc-number">1.31.10.</span> <span class="toc-text">Garbage collection</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Parallel-Programming"><span class="toc-number">1.31.11.</span> <span class="toc-text">Parallel Programming</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Messaging-Serialization-and-Queueing-Systems"><span class="toc-number">1.31.12.</span> <span class="toc-text">Messaging, Serialization, and Queueing Systems</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#A"><span class="toc-number">1.31.13.</span> <span class="toc-text">A*</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Fast-Fourier-Transform"><span class="toc-number">1.31.14.</span> <span class="toc-text">Fast Fourier Transform</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Bloom-Filter"><span class="toc-number">1.31.15.</span> <span class="toc-text">Bloom Filter</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#HyperLogLog"><span class="toc-number">1.31.16.</span> <span class="toc-text">HyperLogLog</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Locality-Sensitive-Hashing"><span class="toc-number">1.31.17.</span> <span class="toc-text">Locality-Sensitive Hashing</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#van-Emde-Boas-Trees"><span class="toc-number">1.31.18.</span> <span class="toc-text">van Emde Boas Trees</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Augmented-Data-Structures"><span class="toc-number">1.31.19.</span> <span class="toc-text">Augmented Data Structures</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Balanced-search-trees"><span class="toc-number">1.31.20.</span> <span class="toc-text">Balanced search trees</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#k-D-Trees"><span class="toc-number">1.31.21.</span> <span class="toc-text">k-D Trees</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Skip-lists"><span class="toc-number">1.31.22.</span> <span class="toc-text">Skip lists</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Network-Flows"><span class="toc-number">1.31.23.</span> <span class="toc-text">Network Flows</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Disjoint-Sets-amp-Union-Find"><span class="toc-number">1.31.24.</span> <span class="toc-text">Disjoint Sets &amp; Union Find</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Math-for-Fast-Processing"><span class="toc-number">1.31.25.</span> <span class="toc-text">Math for Fast Processing</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Treap"><span class="toc-number">1.31.26.</span> <span class="toc-text">Treap</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Linear-Programming-videos"><span class="toc-number">1.31.27.</span> <span class="toc-text">Linear Programming (videos)</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Geometry-Convex-hull-videos"><span class="toc-number">1.31.28.</span> <span class="toc-text">Geometry, Convex hull (videos)</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Discrete-math"><span class="toc-number">1.31.29.</span> <span class="toc-text">Discrete math</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Machine-Learning"><span class="toc-number">1.31.30.</span> <span class="toc-text">Machine Learning</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Additional-Detail-on-Some-Subjects"><span class="toc-number">1.32.</span> <span class="toc-text">Additional Detail on Some Subjects</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Video-Series"><span class="toc-number">1.33.</span> <span class="toc-text">Video Series</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Computer-Science-Courses"><span class="toc-number">1.34.</span> <span class="toc-text">Computer Science Courses</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Papers"><span class="toc-number">1.35.</span> <span class="toc-text">Papers</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#LICENSE"><span class="toc-number">1.36.</span> <span class="toc-text">LICENSE</span></a></li></ol></li></ol>
-    </div>
-
-    <div id="share-footer" style="display: none">
-      <ul>
-  <li><a class="icon" target="_blank" rel="noopener" href="http://www.facebook.com/sharer.php?u=https://ccro.cc/2018/09/30/Google%20Interview%20University%20%E4%B8%80%E5%A5%97%E5%AE%8C%E6%95%B4%E7%9A%84%E5%AD%A6%E4%B9%A0%E6%89%8B%E5%86%8C%E5%B8%AE%E5%8A%A9%E8%87%AA%E5%B7%B1%E5%87%86%E5%A4%87%20Google%20%E7%9A%84%E9%9D%A2%E8%AF%95/"><i class="fa fa-facebook fa-lg" aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="https://twitter.com/share?url=https://ccro.cc/2018/09/30/Google%20Interview%20University%20%E4%B8%80%E5%A5%97%E5%AE%8C%E6%95%B4%E7%9A%84%E5%AD%A6%E4%B9%A0%E6%89%8B%E5%86%8C%E5%B8%AE%E5%8A%A9%E8%87%AA%E5%B7%B1%E5%87%86%E5%A4%87%20Google%20%E7%9A%84%E9%9D%A2%E8%AF%95/&text=Google Interview University 一套完整的学习手册帮助自己准备 Google 的面试"><i class="fa fa-twitter fa-lg" aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="http://www.linkedin.com/shareArticle?url=https://ccro.cc/2018/09/30/Google%20Interview%20University%20%E4%B8%80%E5%A5%97%E5%AE%8C%E6%95%B4%E7%9A%84%E5%AD%A6%E4%B9%A0%E6%89%8B%E5%86%8C%E5%B8%AE%E5%8A%A9%E8%87%AA%E5%B7%B1%E5%87%86%E5%A4%87%20Google%20%E7%9A%84%E9%9D%A2%E8%AF%95/&title=Google Interview University 一套完整的学习手册帮助自己准备 Google 的面试"><i class="fa fa-linkedin fa-lg" aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="https://pinterest.com/pin/create/bookmarklet/?url=https://ccro.cc/2018/09/30/Google%20Interview%20University%20%E4%B8%80%E5%A5%97%E5%AE%8C%E6%95%B4%E7%9A%84%E5%AD%A6%E4%B9%A0%E6%89%8B%E5%86%8C%E5%B8%AE%E5%8A%A9%E8%87%AA%E5%B7%B1%E5%87%86%E5%A4%87%20Google%20%E7%9A%84%E9%9D%A2%E8%AF%95/&is_video=false&description=Google Interview University 一套完整的学习手册帮助自己准备 Google 的面试"><i class="fa fa-pinterest fa-lg" aria-hidden="true"></i></a></li>
-  <li><a class="icon" href="mailto:?subject=Google Interview University 一套完整的学习手册帮助自己准备 Google 的面试&body=Check out this article: https://ccro.cc/2018/09/30/Google%20Interview%20University%20%E4%B8%80%E5%A5%97%E5%AE%8C%E6%95%B4%E7%9A%84%E5%AD%A6%E4%B9%A0%E6%89%8B%E5%86%8C%E5%B8%AE%E5%8A%A9%E8%87%AA%E5%B7%B1%E5%87%86%E5%A4%87%20Google%20%E7%9A%84%E9%9D%A2%E8%AF%95/"><i class="fa fa-envelope fa-lg" aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="https://getpocket.com/save?url=https://ccro.cc/2018/09/30/Google%20Interview%20University%20%E4%B8%80%E5%A5%97%E5%AE%8C%E6%95%B4%E7%9A%84%E5%AD%A6%E4%B9%A0%E6%89%8B%E5%86%8C%E5%B8%AE%E5%8A%A9%E8%87%AA%E5%B7%B1%E5%87%86%E5%A4%87%20Google%20%E7%9A%84%E9%9D%A2%E8%AF%95/&title=Google Interview University 一套完整的学习手册帮助自己准备 Google 的面试"><i class="fa fa-get-pocket fa-lg" aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="http://reddit.com/submit?url=https://ccro.cc/2018/09/30/Google%20Interview%20University%20%E4%B8%80%E5%A5%97%E5%AE%8C%E6%95%B4%E7%9A%84%E5%AD%A6%E4%B9%A0%E6%89%8B%E5%86%8C%E5%B8%AE%E5%8A%A9%E8%87%AA%E5%B7%B1%E5%87%86%E5%A4%87%20Google%20%E7%9A%84%E9%9D%A2%E8%AF%95/&title=Google Interview University 一套完整的学习手册帮助自己准备 Google 的面试"><i class="fa fa-reddit fa-lg" aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="http://www.stumbleupon.com/submit?url=https://ccro.cc/2018/09/30/Google%20Interview%20University%20%E4%B8%80%E5%A5%97%E5%AE%8C%E6%95%B4%E7%9A%84%E5%AD%A6%E4%B9%A0%E6%89%8B%E5%86%8C%E5%B8%AE%E5%8A%A9%E8%87%AA%E5%B7%B1%E5%87%86%E5%A4%87%20Google%20%E7%9A%84%E9%9D%A2%E8%AF%95/&title=Google Interview University 一套完整的学习手册帮助自己准备 Google 的面试"><i class="fa fa-stumbleupon fa-lg" aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="http://digg.com/submit?url=https://ccro.cc/2018/09/30/Google%20Interview%20University%20%E4%B8%80%E5%A5%97%E5%AE%8C%E6%95%B4%E7%9A%84%E5%AD%A6%E4%B9%A0%E6%89%8B%E5%86%8C%E5%B8%AE%E5%8A%A9%E8%87%AA%E5%B7%B1%E5%87%86%E5%A4%87%20Google%20%E7%9A%84%E9%9D%A2%E8%AF%95/&title=Google Interview University 一套完整的学习手册帮助自己准备 Google 的面试"><i class="fa fa-digg fa-lg" aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="http://www.tumblr.com/share/link?url=https://ccro.cc/2018/09/30/Google%20Interview%20University%20%E4%B8%80%E5%A5%97%E5%AE%8C%E6%95%B4%E7%9A%84%E5%AD%A6%E4%B9%A0%E6%89%8B%E5%86%8C%E5%B8%AE%E5%8A%A9%E8%87%AA%E5%B7%B1%E5%87%86%E5%A4%87%20Google%20%E7%9A%84%E9%9D%A2%E8%AF%95/&name=Google Interview University 一套完整的学习手册帮助自己准备 Google 的面试&description="><i class="fa fa-tumblr fa-lg" aria-hidden="true"></i></a></li>
-</ul>
-
-    </div>
-
-    <div id="actions-footer">
-      <ul>
-        <li id="toc"><a class="icon" href="#" onclick='$("#toc-footer").toggle();return false;'><i class="fa fa-list fa-lg" aria-hidden="true"></i> TOC</a></li>
-        <li id="share"><a class="icon" href="#" onclick='$("#share-footer").toggle();return false;'><i class="fa fa-share-alt fa-lg" aria-hidden="true"></i> Share</a></li>
-        <li id="top" style="display:none"><a class="icon" href="#" onclick="$('html, body').animate({ scrollTop: 0 }, 'fast');"><i class="fa fa-chevron-up fa-lg" aria-hidden="true"></i> Top</a></li>
-        <li id="menu"><a class="icon" href="#" onclick='$("#nav-footer").toggle();return false;'><i class="fa fa-bars fa-lg" aria-hidden="true"></i> Menu</a></li>
-      </ul>
-    </div>
-
-  </div>
+<h2 id="LICENSE"><a href="#LICENSE" class="headerlink" title="LICENSE"></a>LICENSE</h2><p><a target="_blank" rel="noopener" href="https://creativecommons.org/licenses/by-sa/4.0/">CC-BY-SA-4.0</a></p>
 </div>
 
-      
-      <footer id="footer">
-  <div class="footer-left">
-    Copyright &copy; 2021 ccro
-  </div>
-  <div class="footer-right">
-    <nav>
-      <ul>
-         
-          <li><a href="/">Home</a></li>
-         
-          <li><a href="/archives/">Writing</a></li>
-         
-          <li><a target="_blank" rel="noopener" href="http://github.com/ccrocc">Projects</a></li>
-        
-      </ul>
-    </nav>
-  </div>
-</footer>
-<!-- sky with stars -->
 
-<script src="/js/sky.js"></script>
-
-
-
-      
-<script src="/lib/justified-gallery/jquery.justifiedGallery.min.js"></script>
-
-
-<script src="/js/main.js"></script>
-
-<!-- Google Analytics -->
-
-    <script type="text/javascript">
-        (function(i,s,o,g,r,a,m) {i['GoogleAnalyticsObject']=r;i[r]=i[r]||function() {
-        (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
-        m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
-        })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
-        ga('create', 'UA-111641564-1', 'auto');
-        ga('send', 'pageview');
-    </script>
-
-<!-- Disqus Comments -->
-
-
-    </div>
-</body>
-</html>
+</article>
+<nav class="pager">
+<a href="/2019/10/19/CYMATICS-Science-Vs-Music-Nigel-Stanford/">← CYMATICS: Science Vs. Music - Nigel Stanford</a>
+<a href="/2018/09/08/%E5%8F%94%E6%9C%AC%E5%8D%8E%E3%80%8A%E4%BA%BA%E7%94%9F%E7%9A%84%E6%99%BA%E6%85%A7%E3%80%8B/">叔本华《人生的智慧》 →</a>
+</nav>
+</main>
+<footer>© 2017–2026 ccro
+<nav><a target="_blank" rel="noopener" href="https://twitter.com/ccro007">Twitter</a><a target="_blank" rel="noopener" href="https://www.facebook.com/ccro007">Facebook</a><a target="_blank" rel="noopener" href="https://www.linkedin.com/in/ccrocc">LinkedIn</a></nav></footer>
+</body></html>
