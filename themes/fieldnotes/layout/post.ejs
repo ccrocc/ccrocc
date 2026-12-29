@@ -1,0 +1,10 @@
+<article class="measure">
+<div class="meta"><strong><%=note(page).type%></strong><i></i><time><%=date(page.date,'YYYY.MM.DD')%></time></div>
+<h1><%=page.title%></h1>
+<% if(page.cover){ %><img class="cover" src="<%=page.cover%>" alt="<%=page.cover_alt||''%>"><% } %>
+<div class="prose" itemprop="articleBody"><%-page.content%></div>
+<div class="tags"><%-list_categories(page.categories,{style:'none',show_count:false})%> <%-list_tags(page.tags,{style:'none',show_count:false})%></div>
+<nav class="pager">
+<% if(page.prev){ %><a href="<%=url_for(page.prev.path)%>">← <%=page.prev.title%></a><% } %>
+<% if(page.next){ %><a href="<%=url_for(page.next.path)%>"><%=page.next.title%> →</a><% } %>
+</nav></article>

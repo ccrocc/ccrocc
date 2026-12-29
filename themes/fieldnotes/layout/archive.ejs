@@ -1,0 +1,8 @@
+<section class="measure"><h1><%=page.tag||page.category||[page.year,page.month].filter(Boolean).join(' / ')||'文章归档'%></h1>
+<% let yr='';page.posts.each(p=>{const y=date(p.date,'YYYY');if(y!==yr){yr=y;%>
+<h2 class="year"><%=yr%></h2><% } %>
+<a class="entry" href="<%=url_for(p.path)%>"><time><%=date(p.date,'MM.DD')%></time><span><%=p.title%></span><small><%=note(p).type%></small></a>
+<% }) %>
+<nav class="pager">
+<% if(page.prev_link){ %><a href="<%=url_for(page.prev_link)%>">← 上一页</a><% } %>
+<% if(page.next_link){ %><a href="<%=url_for(page.next_link)%>">下一页 →</a><% } %></nav></section>
