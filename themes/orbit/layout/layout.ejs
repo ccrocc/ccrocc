@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<% const heading = page.title || page.tag || page.category || (is_archive() ? '归档' : '') %>
+<title><%= heading ? heading + ' · ' : '' %><%= config.title %></title>
+<link rel="canonical" href="<%= url %>">
+<link rel="icon" href="/images/favicon.ico">
+<link rel="alternate" type="application/atom+xml" href="/atom.xml">
+<% if (is_home() && page.current===1) { %><link rel="stylesheet" href="/css/solar.css"><% } %>
+<link rel="stylesheet" href="/css/main.css">
+</head>
+<body>
+<header><a class="brand" href="/"><%= config.title %></a>
+<nav><a href="/archives/">归档</a><a href="https://github.com/ccrocc">GitHub</a><a href="/atom.xml">RSS</a></nav></header>
+<% if (is_home() && page.current===1) { %><%- partial('banner') %><% } %>
+<main><%- body %></main>
+<footer>© 2017–<%= new Date().getFullYear() %> ccro
+<nav><a href="https://twitter.com/ccro007">Twitter</a><a href="https://www.facebook.com/ccro007">Facebook</a><a href="https://www.linkedin.com/in/ccrocc">LinkedIn</a></nav></footer>
+</body></html>

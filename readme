@@ -1,7 +1,0 @@
-### hexo cheatsheet
-- `hexo generate --draft --watch & live-server --port=4000 public`
-
-- $ hexo clean | hexo c
-- $ hexo generate | hexo g
-- $ hexo deploy | hexo d
-

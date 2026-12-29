@@ -1,0 +1,8 @@
+<h1><%= page.tag || page.category || (is_archive() ? [page.year,page.month].filter(Boolean).join(' / ') || '文章归档' : '近期文章') %></h1>
+<% page.posts.each(post=>{ %>
+<a class="row" href="<%= url_for(post.path) %>"><time><%= date(post.date,'YYYY-MM-DD') %></time><span><%= post.title %></span></a>
+<% }) %>
+<nav class="pager">
+<% if(page.prev_link){ %><a href="<%= url_for(page.prev_link) %>">← 上一页</a><% } %>
+<% if(page.next_link){ %><a href="<%= url_for(page.next_link) %>">下一页 →</a><% } %>
+</nav>

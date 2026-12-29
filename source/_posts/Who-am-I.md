@@ -1,11 +1,11 @@
 title: Who am I?
-date: 2017-12-07T15:39:58.730Z
+date: 2017-12-07 15:39:58
 tags: [English, Study, English Study]
 categories: [English]
 ---
 
 <center>
-<video class="video" preload="none" webkit-playsinline="" src="http://api.frdic.com/api/v3/media/mp3/9e330fb7-8f09-11e7-b0dc-000c29ffef9b?type=mp4&amp;filename=29abd133-42de-42d3-bef2-bd37b508e921.mp4" poster="http://static.frdic.com/VideoPool/9e330fb7-8f09-11e7-b0dc-000c29ffef9b/data/29abd133-42de-42d3-bef2-bd37b508e921.jpg" controls="true" playsinline="">
+<video class="video" preload="none" webkit-playsinline="" src="https://api.frdic.com/api/v3/media/mp3/9e330fb7-8f09-11e7-b0dc-000c29ffef9b?type=mp4&amp;filename=29abd133-42de-42d3-bef2-bd37b508e921.mp4" poster="https://static.frdic.com/VideoPool/9e330fb7-8f09-11e7-b0dc-000c29ffef9b/data/29abd133-42de-42d3-bef2-bd37b508e921.jpg" controls="true" playsinline="">
 			</video>
 </center>
 

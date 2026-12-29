@@ -1,5 +1,5 @@
 title: Google Interview University 一套完整的学习手册帮助自己准备 Google 的面试
-date: 2018-09-30T02:09:47.539Z
+date: 2018-09-30 02:09:00
 tags: []
 categories: []
 ---
@@ -251,7 +251,7 @@ Read more about choices:
 - http://www.byte-by-byte.com/choose-the-right-language-for-your-coding-interview/
 - http://blog.codingforinterviews.com/best-programming-language-jobs/
 
-[See language resources here](programming-language-resources.md)
+[See language resources here](https://github.com/jwasham/coding-interview-university/blob/main/programming-language-resources.md)
 
 You'll see some C, C++, and Python learning included below, because I'm learning. There are a few books involved, see the bottom.
 
@@ -310,7 +310,7 @@ Here are my recommendations by language. I don't have resources for all language
 If you read through one of these, you should have all the data structures and algorithms knowledge you'll need to start doing coding problems.
 **You can skip all the video lectures in this project**, unless you'd like a review.
 
-[Additional language-specific resources here.](programming-language-resources.md)
+[Additional language-specific resources here.](https://github.com/jwasham/coding-interview-university/blob/main/programming-language-resources.md)
 
 ### C++
 
@@ -2035,4 +2035,4 @@ Sit back and enjoy. "Netflix and skill" :P
 
 ## LICENSE
 
-[CC-BY-SA-4.0](./LICENSE.txt)
+[CC-BY-SA-4.0](https://creativecommons.org/licenses/by-sa/4.0/)

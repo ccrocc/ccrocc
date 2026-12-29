@@ -1,0 +1,11 @@
+<article>
+<time><%= date(page.date,'YYYY-MM-DD') %></time>
+<h1><%= page.title %></h1>
+<div class="prose" itemprop="articleBody"><%- page.content %></div>
+<%- list_categories(page.categories,{style:'none',show_count:false}) %>
+<%- list_tags(page.tags,{style:'none',show_count:false}) %>
+</article>
+<nav class="pager">
+<% if(page.prev){ %><a href="<%= url_for(page.prev.path) %>">← <%= page.prev.title %></a><% } %>
+<% if(page.next){ %><a href="<%= url_for(page.next.path) %>"><%= page.next.title %> →</a><% } %>
+</nav>

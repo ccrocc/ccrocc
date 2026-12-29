@@ -1,5 +1,5 @@
 title: Top 10 Tips to Boost Your Brain Function
-date: 2018-06-14T00:13:14.631Z
+date: 2018-06-14 00:13:14
 tags: []
 categories: []
 ---

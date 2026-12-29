@@ -1,0 +1,38 @@
+*{box-sizing:border-box}
+:root{color-scheme:dark;--muted:#9ea9bc;--line:#252c39;--accent:#ffb86c}
+body{margin:auto;width:min(90%,780px);background:#0a0d14;color:#e8edf5;font:17px/1.9 system-ui,sans-serif;overflow-wrap:anywhere}
+a{color:var(--accent);text-underline-offset:4px}
+header,footer,nav,.row{display:flex;align-items:center;gap:1.4rem;flex-wrap:wrap}
+header,footer{justify-content:space-between;padding:26px 0;font:14px/1.6 Menlo,monospace}
+header,.row{border-bottom:1px solid var(--line)}
+header a,footer a,.row,.pager a{color:inherit;text-decoration:none}
+.brand{font:bold 20px Menlo,monospace;letter-spacing:-.6px}
+.brand:before{content:"";display:inline-block;background:var(--accent);width:10px;height:10px;border-radius:50%;margin-right:10px;box-shadow:0 0 14px #ff9b4666}
+footer{border-top:1px solid var(--line);margin:56px 0 24px;color:var(--muted)}
+main{margin-top:44px}
+.banner{position:relative;height:210px;overflow:hidden;padding:0;background:radial-gradient(ellipse at center,#341f1740,transparent 68%)}
+.wrapper{position:absolute;left:50%;top:50%;margin:0;width:1100px;transform:translate(-50%,-50%) scale(.74);opacity:1}
+.wrapper .sun{height:150px!important}
+.wrapper>div:not(.sun){margin-top:0;position:absolute;left:0;right:0;top:50%}
+.wrapper .planet{position:relative;top:-20px}
+.banner+main{margin-top:0}
+h1,h2,h3{line-height:1.4;text-wrap:balance}
+h1{font-size:24px;margin:0 0 16px}
+.row{padding:15px 0;flex-wrap:nowrap;line-height:1.65}
+time{font:14px/1.6 Menlo,monospace;white-space:nowrap;color:var(--muted)}
+a:hover,.row:hover time{color:var(--accent)}
+article h1{font-size:clamp(26px,4vw,36px);margin:12px 0 36px}
+.prose{margin-bottom:44px}
+img,video,iframe{display:block;max-width:100%;height:auto;margin:1.6em auto}
+iframe{border:none;width:100%;aspect-ratio:16/9}
+blockquote{margin:1.5em 0;padding:0 1em;border-left:3px solid var(--accent);color:#bdc8d8}
+pre,figure,table{max-width:100%;overflow:auto;margin:1em 0;background:#121822}
+table{display:block} ul,ol{padding-left:1.45em}
+.pager{justify-content:space-between;margin-top:32px;font-size:15px;color:var(--accent);flex-wrap:nowrap}
+.pager a+a{text-align:right}
+@media(max-width:700px){
+ header,footer,nav{gap:14px;font-size:13px}.brand{font-size:16px}
+ .banner{height:138px}.wrapper{transform:translate(-50%,-50%) scale(.42)}
+ .row{display:grid;gap:4px}time{font-size:13px}body{font-size:16px}
+}
+@media(prefers-reduced-motion:reduce){.wrapper *{animation-play-state:paused!important}}
