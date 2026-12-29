@@ -2,6 +2,24 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   
   <url>
+    <loc>https://ccro.cc/lab/index.html</loc>
+    
+    <lastmod>2026-12-29</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://ccro.cc/about/index.html</loc>
+    
+    <lastmod>2026-12-29</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://ccro.cc/2021/10/24/%E5%8F%B2%E4%B8%8A%E6%9C%80%E4%BC%9F%E5%A4%A7%E7%9A%8412%E4%BD%8D%E7%A8%8B%E5%BA%8F%E5%91%98/</loc>
     
     <lastmod>2021-10-24</lastmod>
@@ -153,13 +171,6 @@
   </url>
   
   <url>
-    <loc>https://ccro.cc/tags/Music/</loc>
-    <lastmod>2026-12-29</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
     <loc>https://ccro.cc/tags/English/</loc>
     <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
@@ -202,6 +213,13 @@
   </url>
   
   <url>
+    <loc>https://ccro.cc/tags/Music/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
     <loc>https://ccro.cc/tags/%E5%85%A8%E6%81%AF%E5%AE%87%E5%AE%99/</loc>
     <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
@@ -225,13 +243,6 @@
   </url>
   
   <url>
-    <loc>https://ccro.cc/categories/Music/</loc>
-    <lastmod>2026-12-29</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
     <loc>https://ccro.cc/categories/English/</loc>
     <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
@@ -240,6 +251,13 @@
   
   <url>
     <loc>https://ccro.cc/categories/%E5%BE%97%E5%88%B0/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://ccro.cc/categories/Music/</loc>
     <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
