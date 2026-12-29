@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<% const heading=page.title||page.tag||page.category||(is_archive()?'归档':''); const title=heading?heading+' · '+config.title:config.title; const desc=(is_post()&&note(page).desc)||'CCRO 的 AI 产业观察。追踪技术拐点与资本流向，分析从算力、模型到应用的竞争格局与定价权变化。'; %>
+<% const heading=page.title||page.tag||page.category||(is_archive()?'归档':''); const title=heading?heading+' · '+config.title:config.title; const desc=(is_post()&&note(page).desc)||'CCRO 的个人博客。聊聊 AI 公司在做什么，钱花在哪儿，谁能赚到钱。'; %>
 <title><%= title %></title>
 <meta name="description" content="<%= desc %>">
 <meta property="og:title" content="<%= title %>">
