@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<% const heading=page.title||page.tag||page.category||(is_archive()?'归档':''); const title=heading?heading+' · '+config.title:config.title; const desc=(is_post()&&note(page).desc)||'CCRO 的个人博客。聊聊 AI 公司在做什么，钱花在哪儿，谁能赚到钱。'; %>
+<% const heading=page.title||page.tag||page.category||(is_archive()?'归档':''); const title=heading?heading+' · '+config.title:config.title; const desc=(is_post()&&note(page).desc)||'CCRO 的个人博客。从智能的起源到文明的下一次跃迁，看技术与资本如何塑造未来。'; %>
 <title><%= title %></title>
 <meta name="description" content="<%= desc %>">
 <meta property="og:title" content="<%= title %>">
