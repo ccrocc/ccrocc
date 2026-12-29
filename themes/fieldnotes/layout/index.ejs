@@ -1,6 +1,6 @@
 <% if(!is_home()||page.current!==1){ %><%-partial('archive')%><% }else{ %>
 <section class="hero">
-<img class="scene" src="/art/dawn.webp" width="2022" height="778" fetchpriority="high" alt="三只机械灵长类探索者在日出的山脊上接近黑色方碑，远处的巨行星映着晨光">
+<img class="scene" src="/art/ledger.webp" width="2023" height="777" fetchpriority="high" alt="三只机械灵长类探索者在日出的山脊上接近黑色方碑，远处的巨行星映着晨光">
 <div class="intro"><div class="kicker">FIELD NOTES &nbsp; / &nbsp; EST. 2017</div>
 <h1>CCRO’s <em>Blog</em><span>.</span></h1>
 <p>从智能的起源到文明的下一次跃迁，<br>看技术与资本如何塑造未来。</p>
@@ -14,9 +14,9 @@
 <% for(const t of ['全部',...topics]){ %><button aria-pressed="<%=t==='全部'%>"><%=t%></button><% } %>
 </div></div>
 <div class="shelf">
-<% all.forEach((p,i)=>{const n=note(p); const slot=['/art/computer.svg','/art/terminal.svg','/art/stack.svg'].indexOf(n.art); %>
+<% all.forEach((p,i)=>{const n=note(p); %>
 <a class="story" data-topic="<%=n.type%>" href="<%=url_for(p.path)%>" <%-i>=10?'hidden':''%>>
-<img width="360" height="212" class="image slot-<%=slot%>" src="<%=slot<0?n.art:'/art/morning.webp'%>" loading="<%=i<2?'eager':'lazy'%>" alt="">
+<span class="image<%=n.sheet?' sheet':''%>" <% if(n.sheet){ %>style="--cols:<%=n.cols%>;--rows:<%=n.rows%>;--x:<%=n.x%>;--y:<%=n.y%>"<% } %>><img src="<%=n.art%>" loading="<%=i<3?'eager':'lazy'%>" alt=""></span>
 <div><div class="meta"><strong><%=n.type%></strong><i></i><time><%=date(p.date,'YYYY.MM.DD')%></time><svg><use href="#arrow"/></svg></div>
 <h3><%=p.title%></h3><% if(n.desc){ %><p><%=n.desc%></p><% } %></div>
 </a>
